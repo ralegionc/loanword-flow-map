@@ -1,0 +1,38 @@
+pair,p_pair,nominal,early_era,early_lender,early_ratio,early_loans,late_era,late_lender,late_ratio,late_loans,p_holm,reversal
+Dutch / English,6.789103406634488e-43,True,1100-1500,Dutch,10.79850573025629,40 vs 0,after 1500,English,21.72155500252969,188 vs 1029,2.5119682604547604e-41,True
+Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False
+Arabic / Greek,1.0,False,,,,,,,,,1.0,False
+Arabic / Armenian,1.0,False,,,,,,,,,1.0,False
+Arabic / Latin,0.43613532370759134,False,before 1100,Latin,3.663005662777706,10 vs 17,after 1500,Arabic,1.2083466168696557,7 vs 14,1.0,False
+Arabic / Malay,1.0,False,,,,,,,,,1.0,False
+Arabic / Persian,1.0,False,,,,,,,,,1.0,False
+Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False
+Arabic / Turkish,1.0,False,,,,,,,,,1.0,False
+Aramaic / Greek,1.0,False,,,,,,,,,1.0,False
+Armenian / Georgian,1.0,False,,,,,,,,,1.0,False
+Armenian / Greek,1.0,False,,,,,,,,,1.0,False
+Armenian / Persian,1.0,False,,,,,,,,,1.0,False
+Catalan / French,1.0,False,,,,,,,,,1.0,False
+Coptic / Greek,1.0,False,,,,,,,,,1.0,False
+Arabic / Spanish,1.0,False,,,,,,,,,1.0,False
+Czech / German,1.0,False,,,,,,,,,1.0,False
+Dutch / French,1.0,False,,,,,,,,,1.0,False
+Dutch / Latin,1.0,False,,,,,,,,,1.0,False
+English / French,1.0,False,,,,,,,,,1.0,False
+English / Irish,1.0,False,,,,,,,,,1.0,False
+English / Latin,1.0,False,,,,,,,,,1.0,False
+English / Welsh,1.0,False,,,,,,,,,1.0,False
+French / Irish,1.0,False,,,,,,,,,1.0,False
+French / Italian,1.0,False,,,,,,,,,1.0,False
+French / Latin,1.0,False,,,,,,,,,1.0,False
+French / Portuguese,1.0,False,,,,,,,,,1.0,False
+French / Spanish,1.0,False,,,,,,,,,1.0,False
+Georgian / Greek,1.0,False,,,,,,,,,1.0,False
+German / Latin,1.0,False,,,,,,,,,1.0,False
+Greek / Latin,1.0,False,,,,,,,,,1.0,False
+Greek / Turkish,1.0,False,,,,,,,,,1.0,False
+Hindi / Persian,1.0,False,,,,,,,,,1.0,False
+Irish / Latin,1.0,False,,,,,,,,,1.0,False
+Latin / Portuguese,1.0,False,,,,,,,,,1.0,False
+Latin / Spanish,1.0,False,,,,,,,,,1.0,False
+Persian / Turkish,1.0,False,,,,,,,,,1.0,False

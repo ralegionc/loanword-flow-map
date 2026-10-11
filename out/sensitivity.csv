@@ -1,0 +1,1240 @@
+variant,pair,p_pair,nominal,early_era,early_lender,early_ratio,early_loans,late_era,late_lender,late_ratio,late_loans,p_holm,reversal,testable
+baseline,Czech / Polish,4.5729178284232005e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,3.0181257667593125e-05,True,66
+baseline,Dutch / German,7.468973558160322e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0004854832812804209,True,66
+baseline,Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.002359653408010509,True,66
+baseline,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,66
+baseline,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+baseline,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,Catalan / French,1.0,False,,,,,,,,,1.0,False,66
+baseline,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,66
+baseline,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,66
+baseline,Czech / German,1.0,False,,,,,,,,,1.0,False,66
+baseline,Dutch / French,1.0,False,,,,,,,,,1.0,False,66
+baseline,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / French,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Irish,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,66
+baseline,English / Polish,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,66
+baseline,English / Welsh,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / German,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Irish,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Italian,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Norwegian,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Old Norse,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Polish,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Spanish,1.0,False,,,,,,,,,1.0,False,66
+baseline,French / Swedish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,66
+baseline,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,66
+baseline,German / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,German / Polish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+baseline,Greek / Irish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Greek / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,Greek / Russian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Irish / Latin,1.0,False,,,,,,,,,1.0,False,66
+baseline,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+baseline,Latin / Russian,1.0,False,,,,,,,,,1.0,False,66
+baseline,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,66
+baseline,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,66
+baseline,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,66
+baseline,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+eras split at 1050 and 1500,Czech / Polish,4.5729178284232005e-07,True,1050-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,3.063854945043544e-05,True,67
+eras split at 1050 and 1500,Dutch / German,3.096336354427687e-05,True,1050-1500,Dutch,2.206977770833823,51 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0020435819939222735,True,67
+eras split at 1050 and 1500,Dutch / English,3.607970676719413e-05,True,1050-1500,Dutch,8.049992188606986,180 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.0023451809398676187,True,67
+eras split at 1050 and 1500,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Coptic,0.662856324821902,False,before 1050,Coptic,1.1150273312150252,10 vs 18,1050-1500,Arabic,1.359401274189987,7 vs 13,1.0,False,67
+eras split at 1050 and 1500,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Catalan / French,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Czech / German,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Dutch / French,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / French,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Irish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Old Norse,0.6058230077672369,False,before 1050,English,4.0633598085856715,9 vs 19,1050-1500,Old Norse,1.1480758444541082,3 vs 605,1.0,False,67
+eras split at 1050 and 1500,English / Polish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,English / Welsh,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / German,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Irish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Italian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Norwegian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Polish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Portuguese,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Spanish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,French / Swedish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,German / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,German / Polish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Greek / Irish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Greek / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Greek / Russian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Irish / Latin,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Irish / Old Norse,0.11353487649594488,False,before 1050,Irish,2.2320338878226673,5 vs 24,1050-1500,Old Norse,4.012809655487829,0 vs 22,1.0,False,67
+eras split at 1050 and 1500,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Latin / Russian,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1050 and 1500,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,67
+eras split at 1150 and 1500,German / Italian,2.778935453997826e-21,True,before 1150,German,75.57705228393684,22 vs 0,after 1500,Italian,4.4632029940353295,57 vs 140,1.8896761087185217e-19,True,68
+eras split at 1150 and 1500,Czech / Polish,4.5729178284232005e-07,True,1150-1500,Czech,9.869636404245053,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,3.063854945043544e-05,True,68
+eras split at 1150 and 1500,Dutch / German,1.5499963932815503e-06,True,1150-1500,Dutch,2.5332538537060563,48 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.00010229976195658232,True,68
+eras split at 1150 and 1500,English / Old Norse,2.5909586997889747e-05,True,before 1150,English,3.643236050631317,12 vs 25,1150-1500,Old Norse,5.487586904326681,0 vs 599,0.0016841231548628335,True,68
+eras split at 1150 and 1500,Dutch / English,3.7690034904169676e-05,True,1150-1500,Dutch,8.012938639694193,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.0024121622338668593,True,68
+eras split at 1150 and 1500,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Catalan / French,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Chinese / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Czech / German,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Dutch / French,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / French,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Irish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Polish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Welsh,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,English / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Irish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Italian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Norwegian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Old Norse,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Polish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Portuguese,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / German,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Spanish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,French / Swedish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,German / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,German / Polish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Greek / Irish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Greek / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Greek / Russian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Irish / Latin,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Latin / Russian,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1150 and 1500,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,68
+eras split at 1100 and 1450,Czech / Polish,2.46708245672694e-06,True,1100-1450,Czech,7.936146032290579,31 vs 0,after 1450,Polish,3.0840982109557986,24 vs 41,0.00014062370003343558,True,57
+eras split at 1100 and 1450,Dutch / English,9.364008278463413e-05,True,1100-1450,Dutch,6.761424338301601,154 vs 3,after 1450,English,16.830118284416624,323 vs 1123,0.005243844635939511,True,57
+eras split at 1100 and 1450,Dutch / German,0.004072580974610658,True,1100-1450,Dutch,1.7264245318098073,39 vs 48,after 1450,German,3.601667316342789,83 vs 576,0.22399195360358617,False,57
+eras split at 1100 and 1450,English / Old Norse,0.01494441151284437,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1450,Old Norse,1.8238706651021956,1 vs 602,0.806998221693596,False,57
+eras split at 1100 and 1450,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Catalan / French,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Czech / German,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Dutch / French,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,English / French,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,English / Irish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,English / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,English / Polish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,English / Welsh,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / German,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Irish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Italian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Norwegian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Old Norse,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Polish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Portuguese,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Spanish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,French / Swedish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,German / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,German / Polish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Greek / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Irish / Latin,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Latin / Russian,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1450,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,57
+eras split at 1100 and 1550,Dutch / German,1.873904772710735e-07,True,1100-1550,Dutch,2.7202731516508067,50 vs 48,after 1550,German,4.44034655665406,72 vs 576,2.2486857272528818e-05,True,120
+eras split at 1100 and 1550,Czech / Polish,0.006446278441454762,True,1100-1550,Czech,1.7719873506047552,39 vs 4,after 1550,Polish,3.916208689495656,16 vs 37,0.7671071345331167,False,120
+eras split at 1100 and 1550,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Coptic,0.7214885236142625,False,before 1100,Coptic,1.093360897926176,11 vs 20,1100-1550,Arabic,1.4341834380967928,7 vs 13,1.0,False,120
+eras split at 1100 and 1550,Arabic / English,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Hindi,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Urdu,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Aramaic / Hebrew,0.27463034507355477,False,before 1100,Aramaic,2.093567312765036,72 vs 65,1100-1550,Hebrew,1.148303232668268,16 vs 13,1.0,False,120
+eras split at 1100 and 1550,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Bulgarian / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Bulgarian / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Burmese / English,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Catalan / French,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Catalan / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Catalan / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Catalan / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Catalan / Occitan,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Chinese / English,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Chinese / Russian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Czech / German,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Czech / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Danish / English,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Dutch / English,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Danish / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Dutch / French,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / French,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Hebrew,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Hindi,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Hungarian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Irish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Italian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Malay,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Norman,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Norwegian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Old Norse,0.3030328263462394,False,before 1100,English,3.8284647206981766,11 vs 22,1100-1550,Old Norse,1.2893354508003514,1 vs 602,1.0,False,120
+eras split at 1100 and 1550,English / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Polish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Romanian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Russian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Scots,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,English / Welsh,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Finnish / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Finnish / Swedish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / German,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Irish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Italian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Norwegian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Occitan,0.7025668442627975,False,1100-1550,Occitan,1.2155827286156875,3 vs 97,after 1550,French,5.567782020930175,15 vs 118,1.0,False,120
+eras split at 1100 and 1550,French / Old Norse,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Polish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,French / Swedish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Galician / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,German / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,German / Polish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Irish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Italian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Norwegian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Polish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Romanian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Russian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Hungarian / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Irish / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Italian / Latin,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Italian / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Italian / Romanian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Italian / Spanish,0.8363086649969642,False,1100-1550,Spanish,1.0228384061479678,32 vs 21,after 1550,Italian,1.2016833291438072,305 vs 171,1.0,False,120
+eras split at 1100 and 1550,Italian / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Javanese / Malay,0.5403242927588084,False,1100-1550,Javanese,1.519810665167191,19 vs 5,after 1550,Malay,1.2474032141360833,59 vs 7,1.0,False,120
+eras split at 1100 and 1550,Latin / Norman,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Norwegian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Occitan,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Polish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Romanian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Russian,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Occitan / Spanish,0.6354679257566629,False,1100-1550,Occitan,3.410161368708592,49 vs 0,after 1550,Spanish,1.0968836144234786,25 vs 0,1.0,False,120
+eras split at 1100 and 1550,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Portuguese / Spanish,1.0,False,,,,,,,,,1.0,False,120
+eras split at 1100 and 1550,Romanian / Turkish,1.0,False,,,,,,,,,1.0,False,120
+"four eras, split at 1100, 1500 and 1800",Czech / Polish,1.4356631864524597e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,1500-1800,Polish,4.4698464051590845,10 vs 24,3.359451856298756e-05,True,234
+"four eras, split at 1100, 1500 and 1800",Dutch / German,2.2406920674480967e-05,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,1500-1800,German,3.305213872448992,29 vs 232,0.005220812517154065,True,234
+"four eras, split at 1100, 1500 and 1800",Dutch / English,0.0001106087535004926,True,1100-1500,Dutch,8.031609573178857,179 vs 4,1500-1800,English,19.623279043549044,170 vs 644,0.025661230812114282,True,234
+"four eras, split at 1100, 1500 and 1800",Afrikaans / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Hindi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Malay,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Galician,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Punjabi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Urdu,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Armenian / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Armenian / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Armenian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Belarusian / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bulgarian / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bulgarian / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bulgarian / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bulgarian / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Burmese / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Burmese / Hindi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Burmese / Mon,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bulgarian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Catalan / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / Malay,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Chinese / Mongolian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Coptic / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Czech / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / English,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Faroese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Bengali / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Arabic / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Icelandic,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Danish / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Frisian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Malay,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Dutch / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Finnish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Galician,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Hebrew,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Hindi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Hungarian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Icelandic,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Irish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Korean,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Lithuanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Malay,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Norman,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Tamil,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Urdu,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",English / Welsh,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Estonian / Finnish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Estonian / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / French,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Finnish / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Galician,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / German,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Hungarian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Irish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Korean,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Lithuanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Norman,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Occitan,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Old Norse,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",French / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Galician / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Galician / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Galician / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Georgian / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Georgian / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Georgian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Greek,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Hebrew,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Hungarian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Korean,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Spanish,0.758608155552924,False,1500-1800,Spanish,1.6653851881452213,35 vs 16,after 1800,German,1.0626999363226435,51 vs 23,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",German / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Hungarian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Irish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Lithuanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Greek / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Hindi / Persian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Hungarian / Italian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Hungarian / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Hungarian / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Hungarian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Icelandic / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Irish / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Japanese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Korean,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Italian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Japanese / Korean,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Japanese / Latin,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Japanese / Portuguese,0.9426280062661805,False,1500-1800,Portuguese,1.4709793822645052,19 vs 36,after 1800,Japanese,1.0138565326218048,22 vs 41,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Japanese / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Japanese / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Javanese / Malay,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Korean / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Lithuanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Norman,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Norwegian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Occitan,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Polish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Romanian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Latin / Welsh,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Lithuanian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Malay / Portuguese,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Malay / Tamil,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Mongolian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Norwegian / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Norwegian / Swedish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Persian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Persian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Persian / Urdu,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Polish / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Polish / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Portuguese / Spanish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Romanian / Russian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Romanian / Turkish,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Romanian / Ukrainian,1.0,False,,,,,,,,,1.0,False,234
+"four eras, split at 1100, 1500 and 1800",Tamil / Urdu,1.0,False,,,,,,,,,1.0,False,234
+a receiver needs 20 loans in an era,Italian / Occitan,5.534157391155883e-09,True,1100-1500,Occitan,10.713455862206688,0 vs 52,after 1500,Italian,18.403694173513745,7 vs 15,4.039934895543795e-07,True,73
+a receiver needs 20 loans in an era,Czech / Polish,4.5729178284232005e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,3.292500836464704e-05,True,73
+a receiver needs 20 loans in an era,Dutch / German,7.468973558160322e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0005302971226293829,True,73
+a receiver needs 20 loans in an era,Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.002580870915011494,True,73
+a receiver needs 20 loans in an era,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Catalan / French,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Catalan / Occitan,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Chinese / Sanskrit,0.08617949594099768,True,before 1100,Sanskrit,3.3706949066303693,1 vs 126,after 1500,Chinese,1.7874816352203837,0 vs 28,1.0,False,73
+a receiver needs 20 loans in an era,Czech / German,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Dutch / French,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / French,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Irish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,73
+a receiver needs 20 loans in an era,English / Polish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / German,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Irish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Italian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Norwegian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Occitan,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Old Norse,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,English / Welsh,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Polish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Portuguese,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Swedish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,French / Spanish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,German / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,German / Polish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Greek / Irish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Greek / Russian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Greek / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Irish / Latin,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Javanese / Sanskrit,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Latin / Russian,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Occitan / Spanish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 20 loans in an era,Sanskrit / Tamil,1.0,False,,,,,,,,,1.0,False,73
+a receiver needs 50 loans in an era,Czech / Polish,4.5729178284232005e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,2.8809382319066164e-05,True,63
+a receiver needs 50 loans in an era,Dutch / German,7.468973558160322e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.00046307636060593995,True,63
+a receiver needs 50 loans in an era,Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.002249044654510016,True,63
+a receiver needs 50 loans in an era,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Catalan / French,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Czech / German,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Dutch / French,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / French,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Irish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Polish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,English / Welsh,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / German,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Irish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Italian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Norwegian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Polish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Portuguese,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Spanish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,French / Swedish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,German / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,German / Polish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Greek / Irish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Greek / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Greek / Russian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Irish / Latin,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Latin / Russian,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,63
+a receiver needs 50 loans in an era,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,63
+a pair needs 10 loans in an era,German / Italian,8.336806361993478e-21,True,before 1100,German,92.54049063365893,20 vs 0,after 1500,Italian,4.4632029940353295,57 vs 140,7.753229916653934e-19,True,93
+a pair needs 10 loans in an era,Czech / Polish,4.5729178284232005e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,4.2070844021493445e-05,True,93
+a pair needs 10 loans in an era,Greek / Italian,1.9320458947505344e-06,True,1100-1500,Greek,9.531916077936032,16 vs 0,after 1500,Italian,1.41954056733602,724 vs 188,0.00017581617642229864,True,93
+a pair needs 10 loans in an era,Dutch / German,7.468973558160322e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.000672207620234429,True,93
+a pair needs 10 loans in an era,Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.003281393020514614,True,93
+a pair needs 10 loans in an era,English / Persian,0.00021551064663726557,True,1100-1500,Persian,2.674102184702555,0 vs 15,after 1500,English,21.78217249444224,109 vs 122,0.01896493690407937,True,93
+a pair needs 10 loans in an era,Arabic / French,0.002917166874597067,True,1100-1500,Arabic,5.603077226129675,15 vs 1,after 1500,French,4.681479101351826,154 vs 108,0.2537935180899448,False,93
+a pair needs 10 loans in an era,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Coptic,0.7214885236142625,False,before 1100,Coptic,1.093360897926176,11 vs 20,1100-1500,Arabic,1.377958482911098,6 vs 11,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Bulgarian / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Bulgarian / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Bulgarian / Russian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Catalan / French,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Catalan / Spanish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Chinese / Russian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Chinese / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Chinese / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Danish / Dutch,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Czech / German,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Danish / German,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Dutch / French,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / French,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Irish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,93
+a pair needs 10 loans in an era,English / Polish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,English / Welsh,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / German,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Greek,0.6124252305515601,False,1100-1500,Greek,1.3357583353117677,0 vs 15,after 1500,French,3.2643802670927036,322 vs 559,1.0,False,93
+a pair needs 10 loans in an era,French / Irish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Italian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Norwegian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Old Norse,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Polish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Portuguese,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Scots,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Spanish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,French / Swedish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,German / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Georgian / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,German / Polish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,German / Swedish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Greek / Irish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Greek / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Greek / Persian,1.0,False,before 1100,Persian,1.2022414686962395,22 vs 15,after 1500,Greek,6.215441575994367,16 vs 2,1.0,False,93
+a pair needs 10 loans in an era,Greek / Russian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Hebrew / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Hebrew / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Irish / Latin,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Irish / Old Norse,0.25412856275465157,False,before 1100,Irish,1.7904239693174415,5 vs 28,1100-1500,Old Norse,3.0501226618547466,0 vs 18,1.0,False,93
+a pair needs 10 loans in an era,Javanese / Malay,0.5578027707461191,False,1100-1500,Javanese,2.0150779678226898,13 vs 4,after 1500,Malay,1.2374393418680152,65 vs 8,1.0,False,93
+a pair needs 10 loans in an era,Latin / Old Norse,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Russian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Persian / Russian,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 10 loans in an era,Portuguese / Spanish,1.0,False,,,,,,,,,1.0,False,93
+a pair needs 40 loans in an era,Dutch / German,7.468973558160322e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0003361038101172145,True,45
+a pair needs 40 loans in an era,Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.0016222617180072247,True,45
+a pair needs 40 loans in an era,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Catalan / French,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Czech / German,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Dutch / French,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,English / French,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,English / Irish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,English / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,English / Polish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,English / Welsh,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / German,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Irish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Italian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Polish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Portuguese,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,French / Spanish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,German / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,German / Polish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Greek / Irish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Greek / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Greek / Russian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Irish / Latin,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Latin / Russian,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,45
+a pair needs 40 loans in an era,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,45
+modern-stage rule off (SHORT = 0),Czech / Polish,4.693808184334807e-07,True,1100-1500,Czech,9.046692607003893,37 vs 0,after 1500,Polish,4.083987552719289,18 vs 41,3.0509753198176245e-05,True,65
+modern-stage rule off (SHORT = 0),Dutch / English,0.00017382389179389297,True,1100-1500,Dutch,6.631828401922633,179 vs 4,after 1500,English,18.09409265564962,297 vs 1122,0.01112472907480915,True,65
+modern-stage rule off (SHORT = 0),Dutch / German,0.00048091711344119744,True,1100-1500,Dutch,1.9429061316394827,50 vs 48,after 1500,German,4.035114005833116,72 vs 576,0.030297778146795438,True,65
+modern-stage rule off (SHORT = 0),Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Persian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Malay,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Armenian / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Armenian / Persian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Bengali / Persian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Catalan / French,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Czech / German,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Coptic / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Chinese / Malay,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Dutch / French,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Dutch / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / French,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Irish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Polish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),English / Welsh,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / German,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Irish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Italian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Norwegian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Old Norse,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Polish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Portuguese,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Spanish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),French / Swedish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Georgian / Greek,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Georgian / Persian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),German / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),German / Polish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Greek / Irish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Greek / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Greek / Russian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Greek / Turkish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Hindi / Persian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Irish / Latin,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Latin / Russian,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Latin / Spanish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Latin / Swedish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Latin / Welsh,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule off (SHORT = 0),Persian / Turkish,1.0,False,,,,,,,,,1.0,False,65
+modern-stage rule wider (SHORT = 300),Czech / Polish,4.5729178284232005e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,3.2010424798962404e-05,True,70
+modern-stage rule wider (SHORT = 300),Dutch / German,9.197109292870215e-06,True,1100-1500,Dutch,2.3347665431765527,50 vs 48,after 1500,German,4.206992008884451,72 vs 576,0.0006346005412080449,True,70
+modern-stage rule wider (SHORT = 300),Dutch / English,3.68695845001642e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.0025071317460111657,True,70
+modern-stage rule wider (SHORT = 300),Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Bengali,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Malay,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Persian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Georgian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Armenian / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Armenian / Persian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Catalan / French,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Bengali / Persian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Chinese / Malay,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Czech / German,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Coptic / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Dutch / French,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Dutch / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / French,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Irish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Old Norse,0.024932898812298293,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Polish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),English / Welsh,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / German,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Irish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Italian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Norwegian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Old Norse,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Polish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Portuguese,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Spanish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),French / Swedish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Georgian / Greek,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Georgian / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Georgian / Persian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Georgian / Russian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),German / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),German / Polish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Greek / Irish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Greek / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Greek / Russian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Greek / Turkish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Hindi / Persian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Irish / Latin,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Latin / Russian,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Latin / Spanish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Latin / Swedish,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Latin / Welsh,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,70
+modern-stage rule wider (SHORT = 300),Persian / Turkish,1.0,False,,,,,,,,,1.0,False,70
+"each loan at its window's midpoint, not spread",Arabic / Persian,6.5012373987138625e-09,True,before 1100,Persian,9.11903425042111,6 vs 74,1100-1500,Arabic,4.206341559046241,1633 vs 279,3.1856063253697927e-07,True,49
+"each loan at its window's midpoint, not spread",Czech / Polish,4.5389808142653015e-07,True,1100-1500,Czech,9.411478599221791,37 vs 0,after 1500,Polish,4.089963536846768,18 vs 41,2.1787107908473447e-05,True,49
+"each loan at its window's midpoint, not spread",Dutch / English,3.6293929644602516e-05,True,1100-1500,Dutch,8.045897100908299,179 vs 4,after 1500,English,18.91553441726452,297 vs 1122,0.0017058146932963183,True,49
+"each loan at its window's midpoint, not spread",Arabic / French,0.00012987339793655447,True,1100-1500,Arabic,14.454784688995218,22 vs 2,after 1500,French,8.879783744818885,154 vs 108,0.0059741763050815055,True,49
+"each loan at its window's midpoint, not spread",Dutch / German,0.0011743868891438039,True,1100-1500,Dutch,1.8651186570110214,50 vs 48,after 1500,German,4.050308523533676,72 vs 576,0.052847410011471176,False,49
+"each loan at its window's midpoint, not spread",Arabic / Greek,0.3838509474486639,False,before 1100,Greek,9.55872594558726,5 vs 21,after 1500,Arabic,1.5307196421523486,19 vs 5,1.0,False,49
+"each loan at its window's midpoint, not spread",Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Armenian / Greek,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Armenian / Persian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Bengali / Persian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Catalan / French,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Arabic / Spanish,0.9270799359223215,False,1100-1500,Arabic,107.06416609706086,238 vs 5,after 1500,Spanish,1.0246479230246681,275 vs 15,1.0,False,49
+"each loan at its window's midpoint, not spread",Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Czech / German,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Chinese / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Dutch / French,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Dutch / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / French,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / Irish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / Polish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",English / Welsh,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / German,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Irish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Italian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Norwegian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Polish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Portuguese,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Spanish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",French / Swedish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Georgian / Greek,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Georgian / Persian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",German / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",German / Polish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Greek / Latin,0.5647918752474232,False,before 1100,Greek,2.177856207701526,2815 vs 143,after 1500,Latin,1.4688856729377713,2 vs 52,1.0,False,49
+"each loan at its window's midpoint, not spread",Hindi / Persian,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Irish / Latin,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Latin / Spanish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Latin / Swedish,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Latin / Welsh,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,49
+"each loan at its window's midpoint, not spread",Persian / Turkish,1.0,False,,,,,,,,,1.0,False,49
+loans below an inheritance line stay at the deepest stage,Czech / Polish,2.057558664319923e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,1.3579887184511492e-05,True,66
+loans below an inheritance line stay at the deepest stage,Dutch / German,5.715712515353181e-06,True,1100-1500,Dutch,2.390146259801806,50 vs 48,after 1500,German,4.223283659820158,72 vs 576,0.0003715213134979568,True,66
+loans below an inheritance line stay at the deepest stage,Dutch / English,0.0002324454736717157,True,1100-1500,Dutch,8.284698431890707,181 vs 4,after 1500,English,18.901748493031555,297 vs 1122,0.014876510314989804,True,66
+loans below an inheritance line stay at the deepest stage,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Catalan / French,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Chinese / Japanese,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Czech / German,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Dutch / French,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / French,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Irish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Old Norse,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Polish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,English / Welsh,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / German,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Irish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Italian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Norwegian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Old Norse,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Polish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Spanish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,French / Swedish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,German / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,German / Polish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Greek / Irish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Greek / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Greek / Russian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Irish / Latin,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Latin / Russian,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,66
+loans below an inheritance line stay at the deepest stage,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Chinese / Japanese,3.10305583490918e-196,True,1100-1500,Chinese,383.06793750744436,77 vs 0,after 1500,Japanese,3.9642201024364145,508 vs 815,2.0480168510400588e-194,True,66
+orthographic borrowings kept,Czech / Polish,1.1250276119945292e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.090079547071941,18 vs 41,7.31267947796444e-06,True,66
+orthographic borrowings kept,Dutch / German,6.763196385593489e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0004328445686779833,True,66
+orthographic borrowings kept,Dutch / English,0.00016368735614873153,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.90115807705574,297 vs 1122,0.010312303437370086,True,66
+orthographic borrowings kept,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Catalan,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Chinese,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Marathi,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Aramaic / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Bengali / Persian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Armenian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Chinese / Malay,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Catalan / French,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Czech / German,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Dutch / French,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / French,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Irish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Old Norse,0.024683519866208252,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False,66
+orthographic borrowings kept,English / Polish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Scottish Gaelic,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,English / Welsh,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / German,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Irish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Italian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Norwegian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Old Norse,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Polish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Spanish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,French / Swedish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Georgian / Persian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,German / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,German / Polish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Greek / Hebrew,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Greek / Irish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Greek / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Greek / Russian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Irish / Latin,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Latin / Russian,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Latin / Swedish,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Latin / Welsh,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Persian / Punjabi,1.0,False,,,,,,,,,1.0,False,66
+orthographic borrowings kept,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,66
+explicit borrowing templates only,Dutch / English,3.031820632399419e-41,True,1100-1500,Dutch,10.79850573025629,40 vs 0,after 1500,English,21.72155500252969,188 vs 1029,1.121773633987785e-39,True,37
+explicit borrowing templates only,Arabic / Aramaic,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Greek,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Armenian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Latin,0.44536329150494713,False,before 1100,Latin,3.663005662777706,10 vs 17,after 1500,Arabic,1.2083466168696557,7 vs 14,1.0,False,37
+explicit borrowing templates only,Arabic / Malay,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Persian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Hebrew,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Turkish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Aramaic / Greek,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Armenian / Georgian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Armenian / Greek,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Armenian / Persian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Catalan / French,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Coptic / Greek,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Arabic / Spanish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Czech / German,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Dutch / French,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Dutch / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,English / French,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,English / Irish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,English / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,English / Welsh,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,French / Irish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,French / Italian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,French / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,French / Portuguese,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,French / Spanish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Georgian / Greek,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,German / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Greek / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Greek / Turkish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Hindi / Persian,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Irish / Latin,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Latin / Portuguese,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Latin / Spanish,1.0,False,,,,,,,,,1.0,False,37
+explicit borrowing templates only,Persian / Turkish,1.0,False,,,,,,,,,1.0,False,37

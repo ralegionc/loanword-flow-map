@@ -1,0 +1,4460 @@
+donor_lin,recv_lin,n
+French,Romanian,22656
+French,English,6180
+English,Japanese,4857
+Latin,English,4637
+Latin,Spanish,4014
+Latin,French,3667
+Spanish,Tagalog,2870
+Dutch,Indonesian,2549
+Latin,Italian,2516
+Latin,Portuguese,2183
+French,Dutch,2108
+Russian,Kazakh,1839
+Latin,Catalan,1690
+French,Turkish,1655
+English,Korean,1549
+Arabic,Persian,1517
+Greek,Latin,1450
+Italian,Maltese,1349
+Swedish,Finnish,1288
+English,Chinese,1186
+English,Thai,1183
+Spanish,English,1101
+Spanish,Cebuano,1061
+Japanese,English,1043
+English,Dutch,1038
+Latin,Romanian,1034
+French,Spanish,981
+Arabic,Azerbaijani,931
+Sanskrit,Hindi,930
+Italian,English,910
+Turkish,Serbo-Croatian,870
+English,Spanish,868
+Greek,English,849
+French,Italian,818
+English,Romanian,786
+Russian,Armenian,694
+German,Romanian,692
+Pali,Khmer,691
+English,French,667
+English,Portuguese,659
+Latin,Dutch,659
+German,English,645
+Italian,Romanian,638
+Sanskrit,Malayalam,626
+English,Welsh,624
+English,Irish,615
+English,Italian,584
+Sanskrit,Tamil,563
+Turkish,Romanian,535
+German,Dutch,531
+Sanskrit,Telugu,529
+Pali,Burmese,521
+Hebrew,Yiddish,517
+Latin,Albanian,516
+Aramaic,Arabic,514
+French,Catalan,508
+English,Finnish,507
+Latin,Galician,505
+Persian,Azerbaijani,502
+German,Hungarian,497
+Greek,Coptic,492
+Pali,Thai,480
+English,Indonesian,480
+French,Portuguese,461
+Arabic,English,460
+Sanskrit,Thai,459
+English,Swahili,453
+Sicilian,Maltese,443
+Arabic,Turkish,440
+Spanish,Bikol Central,418
+English,Burmese,411
+Sanskrit,Khmer,409
+Latin,Hungarian,408
+Church Slavonic,Romanian,408
+Hindi,English,404
+Persian,Arabic,403
+French,Danish,398
+Urdu,Phalura,397
+German,Czech,395
+Italian,French,388
+Arabic,Hausa,387
+French,Vietnamese,386
+Javanese,Indonesian,383
+Persian,Turkish,379
+Burmese,Shan,373
+French,Norwegian,368
+Greek,Romanian,362
+English,Malay,359
+Sanskrit,Kannada,353
+Khmer,Thai,347
+Russian,English,332
+Spanish,Portuguese,327
+Italian,Spanish,324
+German,Serbo-Croatian,311
+French,Japanese,307
+Arabic,Swahili,306
+Spanish,Nahuatl,306
+Greek,Spanish,302
+French,Swedish,299
+English,Cebuano,292
+English,Tagalog,289
+Turkish,Macedonian,288
+Norwegian,Northern Sami,283
+French,Khmer,281
+Greek,French,274
+English,Norwegian,272
+French,Greek,272
+French,Arabic,271
+Spanish,Catalan,270
+Persian,Kazakh,266
+English,Hungarian,264
+Arabic,Kazakh,261
+English,German,259
+Polish,Ukrainian,259
+Hungarian,Romanian,253
+Dutch,Sranan Tongo,253
+Bulgarian,Romanian,251
+Arabic,Malay,247
+Turkish,Greek,244
+Latin,Irish,239
+Low German,Danish,238
+Latin,German,236
+English,Marshallese,235
+English,Arabic,235
+Turkish,Arabic,234
+French,Galician,232
+Sanskrit,Gujarati,231
+French,Luxembourgish,231
+Chinese,Japanese,228
+Dutch,English,228
+Russian,Romanian,226
+Latin,Norwegian,225
+German,Japanese,225
+English,Hebrew,218
+English,Zulu,216
+English,Danish,214
+French,Norman,212
+Arabic,Spanish,209
+Greek,Italian,208
+Latin,Asturian,206
+Russian,Ingrian,205
+Russian,Finnish,200
+Japanese,Vietnamese,199
+English,Scottish Gaelic,195
+Tibetan,Chinese,194
+English,Swedish,193
+Greek,Aramaic,193
+Sanskrit,English,192
+Spanish,Hiligaynon,191
+Turkish,Armenian,190
+Polish,Belarusian,190
+Danish,Icelandic,188
+Arabic,Uyghur,188
+Uyghur,Chinese,187
+French,Persian,187
+Hebrew,English,186
+Sanskrit,Tocharian B,185
+Italian,Portuguese,184
+English,Serbo-Croatian,182
+Sanskrit,Bengali,182
+Yiddish,English,179
+Chinese,Thai,177
+Nahuatl,Spanish,173
+Armenian,Georgian,173
+Greek,Aromanian,172
+Burmese,Jingpho,172
+Italian,Greek,170
+English,Norman,170
+Old Norse,English,169
+Afrikaans,English,166
+Russian,Georgian,164
+Spanish,Italian,164
+English,Catalan,160
+Portuguese,English,159
+French,Serbo-Croatian,158
+German,Estonian,158
+French,Czech,157
+Latin,Indonesian,156
+Arabic,Bashkir,155
+Russian,Uzbek,154
+Occitan,French,154
+Greek,Japanese,152
+Greek,Arabic,150
+Spanish,French,150
+Low German,Swedish,149
+Turkish,Albanian,148
+German,Danish,146
+French,Ukrainian,145
+Catalan,Spanish,143
+French,Irish,143
+Russian,Mongolian,143
+Danish,Greenlandic,143
+French,Polish,141
+Arabic,French,139
+English,Turkish,139
+English,Xhosa,138
+German,Swedish,137
+Russian,Komi-Zyrian,136
+Latin,Czech,136
+French,German,135
+Chinese,English,135
+Italian,Japanese,135
+Italian,Catalan,134
+Sanskrit,Urdu,133
+Korean,English,131
+English,Czech,131
+Russian,Yiddish,131
+Sanskrit,Oriya,130
+Latin,Finnish,130
+Latin,Serbo-Croatian,130
+Latin,Latvian,129
+Arabic,Urdu,129
+Thai,Khmer,127
+Japanese,Korean,126
+German,Silesian,125
+German,Polish,125
+Maori,English,124
+Sanskrit,Chinese,123
+Arabic,Northern Kurdish,122
+Arabic,Tajik,122
+Spanish,Basque,122
+English,Hausa,121
+Sanskrit,Malay,120
+Latin,Swedish,119
+English,Telugu,118
+Malay,English,118
+Latin,Occitan,117
+Latin,Polish,115
+English,Polish,114
+English,Malayalam,114
+Turkish,English,114
+Russian,Korean,113
+Arabic,Catalan,112
+Sanskrit,Burmese,112
+Greek,Turkish,111
+Greek,Gothic,110
+Russian,Veps,110
+Persian,Armenian,110
+Spanish,Yogad,108
+Chinese,Manchu,108
+English,Greek,107
+Latin,Greek,107
+English,Persian,106
+Persian,Bashkir,105
+Venetian,Cimbrian,105
+Malay,Tagalog,105
+English,Maltese,105
+Irish,English,103
+Latin,Norman,102
+Japanese,Chinese,102
+Italian,Turkish,102
+Scots,English,102
+Manchu,Chinese,100
+Frankish,French,99
+German,Yiddish,99
+Finnish,Northern Sami,98
+Dutch,Frisian,98
+Latin,Danish,97
+German,Ukrainian,97
+Malay,Chinese,96
+Latin,Japanese,95
+Arabic,Afar,94
+English,Yoruba,93
+Spanish,Japanese,93
+Spanish,Karao,93
+Russian,Yakut,93
+Italian,Arabic,93
+Hawaiian,English,93
+Greek,Armenian,92
+Russian,Yup'ik,91
+Arabic,Hebrew,90
+French,Finnish,90
+Persian,Uyghur,89
+Persian,English,87
+Russian,Japanese,87
+French,Moore,87
+Arabic,Portuguese,86
+German,Norwegian,86
+Chinese,Vietnamese,85
+English,Hawaiian,85
+Russian,Bashkir,85
+Spanish,Sambali,85
+Turkish,Ladino,85
+Aramaic,Hebrew,85
+Portuguese,Spanish,85
+Latin,Ukrainian,85
+Persian,Bengali,84
+Russian,Chinese,83
+Sanskrit,Javanese,82
+Korean,Japanese,82
+Sanskrit,Marathi,82
+Swahili,Kikuyu,82
+German,Finnish,81
+English,Swazi,81
+Low German,German,81
+Italian,Dutch,80
+Chinese,Tagalog,80
+Low German,Norwegian,80
+Italian,Serbo-Croatian,79
+Arabic,Central Atlas Tamazight,78
+German,Spanish,78
+Serbo-Croatian,Romanian,78
+Spanish,Galician,77
+French,Malagasy,77
+Persian,Georgian,75
+Quechua,Spanish,74
+Russian,Azerbaijani,74
+English,Manx,74
+Greek,Albanian,74
+Persian,Kyrgyz,73
+German,Luxembourgish,73
+Ukrainian,Romanian,73
+Armenian,Turkish,72
+Tagalog,English,72
+Mongolian,Chinese,72
+French,Korean,71
+English,Fiji Hindi,71
+English,Macedonian,71
+Dutch,Japanese,70
+Yiddish,Dutch,70
+Georgian,Mingrelian,69
+Arabic,Italian,69
+Basque,Spanish,69
+Polish,Yiddish,68
+English,Ukrainian,68
+Greek,Georgian,68
+English,Maori,68
+Latin,Bourguignon,67
+Spanish,Dutch,67
+French,Hungarian,67
+German,Latvian,66
+English,Afrikaans,66
+German,French,66
+German,Lower Sorbian,65
+French,Chinese,65
+Persian,Northern Kurdish,64
+Arabic,Dhivehi,64
+Bengali,Garo,64
+Arabic,Tigre,64
+Turkish,Azerbaijani,63
+Russian,Czech,63
+Sotho,Phuthi,63
+Spanish,Ilocano,63
+Russian,Bulgarian,63
+Hebrew,Arabic,63
+Turkish,Abkhaz,62
+Afrikaans,Xhosa,62
+Spanish,Zoogocho Zapotec,62
+Occitan,Italian,62
+Arabic,Georgian,62
+Armenian,Northern Kurdish,62
+English,Chuukese,61
+German,Russian,60
+Hausa,Yoruba,60
+Lombardic,Italian,60
+Greek,Serbo-Croatian,59
+Sanskrit,Assamese,59
+English,Pennsylvania German,59
+Javanese,Malay,58
+Swahili,English,58
+Turkish,Northern Kurdish,58
+French,Russian,57
+Portuguese,Japanese,57
+Arabic,Chinese,57
+Frankish,Latin,57
+Old Tupi,Portuguese,56
+Aramaic,Armenian,56
+Arabic,Bengali,56
+Arabic,Aramaic,56
+Hindi,Burmese,55
+French,Yiddish,55
+Sanskrit,Nepali,55
+Arabic,Hindi,55
+Latin,Chinese,54
+English,Vietnamese,54
+Japanese,Indonesian,54
+Persian,Hindi,54
+French,Macedonian,54
+Greek,Portuguese,53
+Arabic,Armenian,53
+Swahili,Rwanda-Rundi,53
+Italian,Finnish,53
+Pali,Mon,53
+Arabic,Assyrian Neo-Aramaic,52
+Romani,Romanian,52
+Spanish,Arabic,51
+Occitan,Spanish,51
+German,Italian,51
+Swedish,English,51
+English,Georgian,51
+German,Macedonian,51
+English,Yiddish,50
+Arabic,Indonesian,50
+Mon,Burmese,50
+Latin,Russian,50
+Coptic,Arabic,49
+Arabic,Amharic,49
+German,Korean,49
+Greek,Hebrew,49
+Dutch,Malay,49
+Urdu,Tamil,49
+Sanskrit,Magahi,48
+Italian,German,48
+Low German,Latvian,48
+Russian,Karelian,47
+Turkish,Georgian,47
+Spanish,Waray-Waray,47
+Serbo-Croatian,Albanian,47
+Latin,Arabic,47
+Finnish,Estonian,46
+Afrikaans,Zulu,46
+English,Russian,46
+Persian,Urdu,46
+Persian,Pashto,46
+Turkish,Hungarian,46
+Italian,Albanian,46
+Italian,Korean,46
+Persian,Punjabi,45
+Italian,Norwegian,45
+Thai,Chinese,45
+English,Icelandic,45
+Urdu,English,45
+French,Crimean Tatar,45
+Arabic,Uzbek,44
+Japanese,Spanish,44
+Old Norse,Norman,44
+Sanskrit,Japanese,44
+English,Tamil,44
+Akkadian,Aramaic,43
+English,Atong (India),43
+Kimbundu,Portuguese,43
+Italian,Hungarian,43
+Danish,Norwegian,43
+Polish,English,43
+Welsh,English,42
+Swahili,Lingala,42
+English,Dhivehi,42
+Japanese,Rukai,42
+Malay,Dutch,42
+Russian,Serbo-Croatian,42
+Albanian,Aromanian,42
+Hungarian,Serbo-Croatian,42
+Thai,Lao,41
+English,Khmer,41
+Persian,Aramaic,41
+Arabic,Fula,41
+Tagalog,Bikol Central,41
+Russian,Ukrainian,41
+Dutch,French,41
+Russian,Kyrgyz,41
+Spanish,Quechua,40
+Greek,German,40
+German,Chinese,40
+Turkish,Persian,40
+Hebrew,Aramaic,40
+Portuguese,Indonesian,40
+Portuguese,Malay,40
+Georgian,Armenian,39
+Sranan Tongo,Dutch,39
+Russian,Turkmen,39
+Sanskrit,Tagalog,39
+English,Malagasy,39
+Greek,Finnish,39
+Chinese,Biao,39
+German,Slovene,38
+Polish,Czech,38
+French,Thai,38
+Indonesian,English,38
+Spanish,Romanian,38
+Hebrew,Ladino,38
+English,Galician,37
+Japanese,Portuguese,37
+Church Slavonic,Russian,37
+Low German,Estonian,37
+Spanish,Chamicuro,37
+Kanuri,Hausa,37
+Turkish,Laz,37
+Turkish,Crimean Tatar,37
+Persian,Sindhi,37
+Scottish Gaelic,English,37
+Latin,Gothic,37
+English,Armenian,36
+Occitan,Portuguese,36
+Sumerian,Akkadian,36
+Russian,Lithuanian,36
+Portuguese,Tetum,36
+Japanese,Marshallese,36
+Javanese,Balinese,36
+French,Lao,36
+Dutch,German,35
+English,Lithuanian,35
+Ukrainian,Yiddish,35
+Persian,Turkmen,35
+Persian,Kashmiri,35
+Thai,English,35
+Pali,Lao,35
+English,Chichewa,35
+Portuguese,French,34
+English,Albanian,34
+Turkish,Ubykh,34
+Mongolian,Tuvan,34
+Bengali,Santali,34
+Armenian,Udi,34
+Italian,Cimbrian,34
+English,Tongan,34
+Greek,Catalan,34
+Polish,Kashubian,34
+English,Shan,34
+Yiddish,Hebrew,34
+Spanish,Southeastern Tepehuan,33
+Malay,Thai,33
+Tamil,English,33
+Malay,Cebuano,33
+Arabic,Kyrgyz,33
+Mongolian,Manchu,33
+Portuguese,Konkani,33
+Tamil,Malay,33
+Japanese,Finnish,33
+Hebrew,Chinese,33
+Polish,Romanian,33
+Arabic,Tigrinya,32
+English,Hindi,32
+Japanese,Yami,32
+German,Bulgarian,32
+Portuguese,Swahili,32
+English,Slovak,31
+Greek,Dutch,31
+English,Shona,31
+Russian,Uyghur,31
+Italian,Slavomolisano,31
+Chinese,Burmese,31
+Spanish,Chinese,30
+Spanish,Cahuilla,30
+English,Estonian,30
+Taíno,Spanish,30
+Chinese,Mongolian,30
+Czech,Serbo-Croatian,30
+Finnish,Inari Sami,30
+Spanish,Navajo,30
+Spanish,Finnish,30
+Mapudungun,Spanish,30
+Persian,Chinese,30
+Greek,Laz,30
+Russian,Latvian,30
+Yoruba,English,30
+Spanish,Maranao,30
+Old East Slavic,Latvian,29
+French,Lingala,29
+Venetian,Greek,29
+Low German,English,29
+Russian,Skolt Sami,29
+Persian,Uzbek,29
+Latin,Basque,29
+Gaulish,Latin,29
+Ukrainian,English,29
+Arabic,Kumyk,29
+Arabic,Japanese,29
+Latin,Venetian,29
+French,Armenian,29
+Japanese,French,29
+Arabic,Kabyle,29
+Turkish,Aromanian,29
+Italian,Czech,28
+Arabic,Pashto,28
+Persian,Assyrian Neo-Aramaic,28
+Tibetan,Wutunhua,28
+Tavringer Romani,Swedish,28
+Zulu,English,28
+French,Alemannic German,28
+Malay,Indonesian,28
+Japanese,Italian,28
+Polish,Russian,28
+French,Lithuanian,28
+Italian,Alemannic German,27
+Armenian,Greek,27
+Occitan,Catalan,27
+Japanese,Chuukese,27
+Old East Slavic,Finnish,27
+Occitan,Galician,27
+Greek,Ukrainian,27
+Bengali,English,27
+Cebuano,Tagalog,27
+Betawi,Indonesian,27
+Latin,Friulian,27
+Low German,Dutch,27
+Latin,Korean,27
+French,Asturian,26
+French,Albanian,26
+Spanish,Masbatenyo,26
+Serbo-Croatian,Hungarian,26
+Church Slavonic,Ukrainian,26
+Armenian,English,26
+Russian,Tajik,26
+Hungarian,English,26
+Japanese,Thai,26
+Punjabi,English,26
+Hindi,Dhivehi,26
+Galician,Spanish,26
+Arabic,Dutch,26
+Danish,Faroese,26
+Russian,Livvi,25
+Armenian,Aghwan,25
+Spanish,Chavacano,25
+Bengali,Atong (India),25
+Azerbaijani,Armenian,25
+Latin,Romansch,25
+Latin,Dalmatian,25
+French,Slovak,25
+Dutch,Javanese,25
+Old Norse,French,25
+Chinese,Kavalan,25
+Latin,Hebrew,25
+Hindi,Telugu,25
+Georgian,Svan,25
+Ge'ez,Arabic,25
+Swedish,Norwegian,25
+Dharug,English,25
+French,Breton,25
+Arabic,Galician,25
+Latin,Macedonian,24
+Balinese,Indonesian,24
+Greek,Irish,24
+Portuguese,Dutch,24
+Sanskrit,Lao,24
+French,Limburgish,24
+Greek,Macedonian,24
+English,Phuthi,24
+American English,Japanese,24
+Norwegian,English,24
+German,Slovak,24
+Spanish,Mezquital Otomi,24
+German,Portuguese,24
+Vietnamese,English,24
+Italian,Ligurian,24
+Tibetan,English,23
+Russian,Hebrew,23
+Arabic,Adyghe,23
+Georgian,English,23
+Arabic,Latin,23
+Latin,Welsh,23
+Russian,Crimean Tatar,23
+Chinese,Indonesian,23
+Latin,Ladin,23
+Persian,Magahi,23
+Hebrew,Dutch,23
+Venetian,Italian,23
+Turkish,Adyghe,23
+Italian,Chinese,23
+Nahuatl,English,23
+Pali,Shan,23
+French,Latvian,22
+Phoenician,Greek,22
+Arabic,Ge'ez,22
+Italian,Swedish,22
+Ainu,Japanese,22
+French,Rwanda-Rundi,22
+Amharic,Sidamo,22
+Portuguese,Hunsrik,22
+Latin,Coptic,22
+Latin,Yiddish,22
+Hebrew,Korean,22
+Arabic,Turkmen,22
+Italian,Polish,22
+Burmese,English,22
+Chinese,Khmer,22
+Greek,Church Slavonic,22
+Indonesian,Dutch,22
+Greek,Korean,22
+Italian,Galician,22
+Serbo-Croatian,English,22
+English,Southern Ndebele,22
+Armenian,Azerbaijani,22
+Persian,Central Kurdish,22
+Malay,Bikol Central,22
+Afrikaans,Southern Ndebele,22
+French,Georgian,22
+Latin,Breton,22
+Abkhaz,Mingrelian,22
+Polish,Vilamovian,21
+English,Tok Pisin,21
+Sanskrit,Sinhalese,21
+Arabic,Thai,21
+French,Hausa,21
+Albanian,Romanian,21
+Persian,Malay,21
+Portuguese,Catalan,21
+Parthian,Armenian,21
+Latin,Lithuanian,21
+German,Hebrew,21
+French,Wolof,21
+Afrikaans,Shona,20
+Turkish,French,20
+Thai,Burmese,20
+Arabic,Greek,20
+Mexican Spanish,English,20
+Russian,Estonian,20
+English,Choctaw,20
+Persian,Kholosi,20
+Cebuano,English,20
+Azerbaijani,Talysh,20
+Spanish,Copala Triqui,20
+English,Assyrian Neo-Aramaic,20
+Sanskrit,Mon,20
+Indonesian,Cia-Cia,20
+Sanskrit,Awadhi,20
+Thai,Urak Lawoi',20
+Arabic,Norwegian,20
+Spanish,San Pedro Amuzgos Amuzgo,20
+Arabic,Zazaki,20
+Italian,Slovene,20
+Caló,Spanish,20
+Mongolian,English,20
+Russian,French,20
+Afrikaans,Swazi,20
+Sanskrit,Tulu,19
+Greek,Norwegian,19
+okz-A,Thai,19
+Latin,Frisian,19
+French,Latin,19
+French,Icelandic,19
+Turkish,Italian,19
+Italian,Italiot Greek,19
+Old Norse,Scots,19
+Russian,Italian,19
+Chinese,Malay,19
+French,Belarusian,19
+Chinese,Sakizaya,19
+Spanish,Korean,19
+Old Norse,Finnish,19
+English,Kikuyu,19
+Hebrew,Greek,19
+Latin,Cornish,19
+Dutch,Swedish,19
+Latin,Icelandic,19
+English,Pashto,19
+Egyptian,Meroitic,19
+Arabic,Central Kurdish,19
+Japanese,Sakizaya,18
+English,Cornish,18
+Japanese,Dutch,18
+Marathi,English,18
+Low German,Icelandic,18
+Persian,Oriya,18
+Brazilian Portuguese,English,18
+Burmese,Thai,18
+Italian,Sassarese,18
+Hausa,Nupe,18
+Russian,Turkish,18
+Yoruba,Portuguese,18
+Spanish,Jakaltek,18
+Swahili,Malagasy,18
+Georgian,Ossetian,18
+French,Welsh,18
+French,West Flemish,18
+Venetian,Serbo-Croatian,18
+French,Hebrew,18
+Greek,Bulgarian,18
+Arabic,Punjabi,18
+Greek,Assyrian Neo-Aramaic,18
+Slovak,Hungarian,18
+Greek,Aghwan,18
+Russian,Alutiiq,17
+Arabic,Wolof,17
+French,Bulgarian,17
+Gujarati,English,17
+Russian,Chechen,17
+Russian,Abkhaz,17
+English,Abenaki,17
+Latin,Turkish,17
+Burmese,Mon,17
+Italian,Sardinian,17
+Okinawan,Japanese,17
+Danish,English,17
+Italian,Danish,17
+Khmer,Chinese,17
+Vietnamese,Khmer,17
+Sundanese,Indonesian,17
+Spanish,Yatzachi Zapotec,17
+Egyptian,English,17
+English,Fanagalo,17
+Yoruba,Hausa,17
+Dutch,Russian,17
+Sanskrit,Punjabi,17
+English,Tokelauan,17
+Sanskrit,Persian,17
+Albanian,Serbo-Croatian,17
+Arabic,Korean,17
+Dutch,Afrikaans,17
+Armenian,Laz,17
+Spanish,Chayuco Mixtec,17
+Sanskrit,Pali,17
+Adyghe,Abkhaz,17
+Sanskrit,Indonesian,17
+Yiddish,Hungarian,16
+Russian,Belarusian,16
+Amharic,English,16
+Catalan,Portuguese,16
+Livonian,Latvian,16
+Malay,Tausug,16
+Vietnamese,Muong,16
+English,Rarotongan,16
+Spanish,Papiamentu,16
+Spanish,Chibcha,16
+Spanish,Huichol,16
+Greek,Russian,16
+Russian,Polish,16
+Italian,Mòcheno,16
+Italian,Russian,16
+Catalan,English,16
+Persian,Hebrew,16
+Hindi,Tamil,16
+Portuguese,Italian,16
+Afrikaans,Phuthi,16
+Ukrainian,Polish,16
+Spanish,Tezoatlán Mixtec,16
+Venetian,Turkish,16
+Sanskrit,Tocharian A,16
+Greek,Lithuanian,16
+Greek,Persian,16
+Greek,Polish,16
+Latin,Aragonese,16
+Greek,Chinese,16
+Low German,Old Norse,15
+Malay,Tok Pisin,15
+English,Latvian,15
+Persian,Tatar,15
+English,Fijian,15
+Northern Sami,Norwegian,15
+British English,Japanese,15
+Hindi,Swahili,15
+Portuguese,Javanese,15
+Indonesian,Ternate,15
+Russian,Dutch,15
+Sanskrit,Konkani,15
+Latin,Piedmontese,15
+Russian,Southern Yukaghir,15
+Greek,Latvian,15
+Dutch,Chinese,15
+French,Corsican,15
+Arabic,Somali,15
+Spanish,Magdalena Peñasco Mixtec,15
+Swedish,Danish,15
+Arabic,Ladino,15
+Tok Pisin,Rotokas,15
+French,Romansch,14
+Turkish,Ukrainian,14
+Sanskrit,Dhivehi,14
+Sanskrit,Braj,14
+Serbo-Croatian,Macedonian,14
+Sanskrit,Bhojpuri,14
+Latin,Slovak,14
+Czech,Polish,14
+Kannada,Konkani,14
+Portuguese,Sranan Tongo,14
+Khmer,Lao,14
+Russian,Persian,14
+Italian,Ukrainian,14
+Japanese,Ainu,14
+Tagalog,Ilocano,14
+Malay,Ternate,14
+Russian,Tuvan,14
+Romani,French,14
+English,Belarusian,14
+Finnish,Ingrian,14
+Burmese,Chinese,14
+Spanish,Isthmus Mixe,14
+Irish,Yola,14
+Arabic,Tashelhit,14
+Hungarian,Czech,14
+Spanish,Highland Popoluca,14
+Indonesian,Malay,14
+Aramaic,Ge'ez,14
+Persian,Baluchi,14
+Old Norse,Norwegian,14
+Spanish,Sardinian,14
+German,Crimean Tatar,14
+Tagalog,Chavacano,14
+English,Chinook Jargon,14
+Mingrelian,Svan,14
+Azerbaijani,Persian,14
+English,Tlingit,13
+Upper Sorbian,Lower Sorbian,13
+Akkadian,Hebrew,13
+French,Occitan,13
+French,Romagnol,13
+Tswana,English,13
+Romani,Hungarian,13
+Ge'ez,Amharic,13
+Japanese,Okinawan,13
+Persian,Thai,13
+Persian,Kumyk,13
+Catalan,Galician,13
+Icelandic,English,13
+Portuguese,Kabuverdianu,13
+Scots,Scottish Gaelic,13
+Highland Popoluca,Nahuatl,13
+Russian,German,13
+English,Scots,13
+Hindi,Arabic,13
+Hindi,Atong (India),13
+Spanish,Asi,13
+French,Afar,13
+Old Norse,Japanese,13
+Parthian,Persian,13
+Malay,Malagasy,13
+Malay,Maranao,13
+Tagalog,Chinese,13
+German,Catalan,13
+Arabic,Magahi,13
+Arabic,Malayalam,13
+Arabic,Crimean Tatar,13
+French,Estonian,13
+French,Scottish Gaelic,13
+Japanese,Danish,13
+Samoan,Tokelauan,13
+okz-P,Thai,13
+English,Sranan Tongo,13
+Latin,Crimean Tatar,13
+Latin,Corsican,13
+Latin,Armenian,13
+Turkish,Russian,12
+Turkish,Bulgarian,12
+Arabic,Kashmiri,12
+Latin,Sardinian,12
+Greek,Sanskrit,12
+Latin,Georgian,12
+Arabic,Coptic,12
+Arabic,Javanese,12
+French,Slovene,12
+Afrikaans,Sotho,12
+Tahitian,Rapa Nui,12
+English,Eastern Arrernte,12
+English,Farefare,12
+Minangkabau,Indonesian,12
+Chinese,Tangut,12
+Chinook Jargon,English,12
+Chinese,Uyghur,12
+Spanish,Tataltepec Chatino,12
+Old South Arabian,Arabic,12
+German,Kashubian,12
+Norwegian,Danish,12
+Spanish,Northern Tepehuan,12
+Old Norse,Scottish Gaelic,12
+Sanskrit,Tibetan,12
+Serbo-Croatian,Slovene,12
+Breton,French,12
+German,Tok Pisin,12
+Hindi,Santali,12
+Greek,Czech,12
+Khmer,English,12
+Russian,Buryat,12
+Spanish,Mayo,12
+Spanish,Huave,12
+Arabic,Tamil,12
+Romanian,English,12
+Russian,Macedonian,12
+English,Western Kayah,12
+Spanish,Asturian,12
+Shan,Burmese,12
+Russian,Spanish,12
+French,Vilamovian,12
+Sanskrit,Newar,12
+Russian,Tatar,12
+Venetian,Albanian,12
+Nepali,English,11
+Mongolian,Korean,11
+Ossetian,Abkhaz,11
+Persian,Telugu,11
+Italian,Macedonian,11
+Persian,Bhojpuri,11
+Spanish,Western Juxtlahuaca Mixtec,11
+Old Norse,Irish,11
+German,Lithuanian,11
+Spanish,San Juan Colorado Mixtec,11
+Georgian,Abkhaz,11
+Turkish,Zazaki,11
+English,Tibetan,11
+Haitian Creole,English,11
+Russian,Norwegian,11
+Greek,Indonesian,11
+Dutch,Danish,11
+Shona,Chichewa,11
+Hindi,Persian,11
+Prakrit,Tamil,11
+Avestan,Persian,11
+Russian,Chuvash,11
+Spanish,German,11
+Arabic,Tarifit,11
+Portuguese,Chichewa,11
+German,Romansch,11
+Arabic,Bambara,11
+German,Turkish,11
+English,Navajo,11
+Inuktitut,English,11
+Khmer,Vietnamese,11
+Malay,Iban,11
+Spanish,Francisco León Zoque,11
+French,Burmese,11
+Spanish,Aklanon,11
+Dutch,Italian,11
+Egyptian,Hebrew,11
+Tibetan,Mongolian,11
+Korean,Chinese,11
+Latin,Old Norse,11
+Sanskrit,Balinese,11
+Malay,Central Melanau,11
+Hausa,English,11
+Tagalog,Spanish,11
+Malay,Semai,11
+Mingrelian,Abkhaz,11
+French,Indonesian,11
+Turkish,Assyrian Neo-Aramaic,11
+English,Crimean Tatar,11
+Latin,Ligurian,11
+Persian,Malvi,11
+Chinese,Dongxiang,11
+Jamaican Creole,English,11
+Church Slavonic,Serbo-Croatian,11
+Portuguese,Thai,11
+Thai,Nyah Kur,11
+Egyptian,Greek,11
+Spanish,Cora,11
+Czech,Silesian,11
+Yiddish,German,10
+Russian,Swedish,10
+Dutch,Papiamentu,10
+Afrikaans,Dutch,10
+Greek,Ge'ez,10
+Prakrit,Kannada,10
+Russian,Hungarian,10
+Hebrew,Finnish,10
+Low German,Lower Sorbian,10
+Latvian,Livonian,10
+Kipchak,Arabic,10
+Greek,Egyptian,10
+Hungarian,Slovak,10
+Indonesian,Chinese,10
+English,Yup'ik,10
+Basque,English,10
+Kongo,Lingala,10
+English,Tsonga,10
+Latin,Sicilian,10
+Russian,Portuguese,10
+Aragonese,Spanish,10
+Japanese,Arabic,10
+Spanish,San Juan Atzingo Popoloca,10
+Georgian,Bats,10
+Georgian,Laz,10
+Swedish,Ingrian,10
+Tagalog,Kapampangan,10
+Arabic,Harari,10
+Manchu,Korean,10
+Swahili,Chichewa,10
+Mon,Western Pwo,10
+Latin,Bulgarian,10
+Yoruba,Krio,10
+Swedish,Japanese,10
+Fula,Hausa,10
+German,Belarusian,10
+Spanish,Rayón Zoque,10
+German,Icelandic,10
+Spanish,Yosondúa Mixtec,10
+Greek,Swedish,10
+Sanskrit,Kachchi,10
+Danish,Swedish,10
+Sanskrit,Italian,10
+Persian,Dhivehi,10
+Spanish,Norwegian,10
+Chinese,Amis,10
+Persian,Southern Altai,10
+Thai,Lü,10
+Malay,Ilocano,10
+Scottish Gaelic,Scots,10
+Portuguese,Telugu,10
+Sanskrit,Portuguese,10
+Arabic,Burmese,10
+Polish,Lithuanian,10
+Spanish,Kapampangan,10
+Persian,Gojri,10
+Japanese,Kavalan,10
+Japanese,Pohnpeian,10
+Turkish,Czech,9
+Persian,Russian,9
+Italian,Icelandic,9
+Italian,Hebrew,9
+Chinese,Ai-Cham,9
+Spanish,O'odham,9
+Spanish,Pipil,9
+Frankish,Occitan,9
+Spanish,Southern Catanduanes Bicolano,9
+Old Norse,Danish,9
+Malay,Kapampangan,9
+English,Faroese,9
+Tamil,Indonesian,9
+French,Haitian Creole,9
+Northern Kurdish,Assyrian Neo-Aramaic,9
+Italian,Somali,9
+Italian,Yiddish,9
+Malay,Makasar,9
+Nepali,Gamale Kham,9
+Mongolian,Tibetan,9
+Latin,Assyrian Neo-Aramaic,9
+Dutch,Spanish,9
+Japanese,Hebrew,9
+French,Sicilian,9
+French,Low German,9
+Latin,Lower Sorbian,9
+Persian,Greek,9
+English,Lao,9
+English,Latin,9
+Low German,Saterland Frisian,9
+Church Slavonic,Belarusian,9
+Javanese,Dutch,9
+Church Slavonic,Old East Slavic,9
+Gaulish,French,9
+Spanish,Chamorro,9
+Finnish,English,9
+English,Mohegan-Pequot,9
+Aramaic,Yiddish,9
+Armenian,Arabic,9
+Kapampangan,Tagalog,9
+English,Amharic,9
+Thai,Japanese,9
+Japanese,Hungarian,9
+Spanish,Oluta Popoluca,9
+Arabic,Yoruba,9
+Portuguese,Shona,9
+Portuguese,Arabic,9
+Irish,Welsh,9
+Arabic,Tatar,9
+Assamese,Garo,9
+Assamese,Hajong,9
+Russian,Slovak,9
+Assamese,English,9
+English,Pitjantjatjara,9
+Armenian,Zazaki,9
+Hindi,Malay,9
+Latin,Slovene,9
+Malay,Arabic,9
+Malay,Burmese,9
+Korean,Indonesian,9
+Korean,Thai,9
+Russian,Thai,9
+Baatonum,Yoruba,9
+Dutch,Limburgish,9
+Turkish,Slovene,9
+Afrikaans,Venda,8
+French,Rade,8
+Greek,Galician,8
+Dutch,Norwegian,8
+Vietnamese,Japanese,8
+Vietnamese,Chinese,8
+Venetian,Portuguese,8
+Guaraní,Spanish,8
+Austrian German,Serbo-Croatian,8
+Sanskrit,Karo Batak,8
+Sanskrit,Mongolian,8
+English,Urdu,8
+Sanskrit,Spanish,8
+Sanskrit,Toba Batak,8
+Russian,Kumyk,8
+Austrian German,Hungarian,8
+Cajun French,English,8
+Spanish,Central Tarahumara,8
+Hindi,Japanese,8
+Hindi,Bengali,8
+Russian,Moksha,8
+Russian,Manchu,8
+Quechua,English,8
+Romanian,Hungarian,8
+Shona,English,8
+Russian,Arabic,8
+Spanish,Danish,8
+Sogdian,Persian,8
+Hindi,Ladakhi,8
+Hindi,Kannada,8
+Bavarian,Hungarian,8
+Belarusian,Lithuanian,8
+Hebrew,Italian,8
+Russian,Khakas,8
+Japanese,Amis,8
+Northern Thai,Eastern Lawa,8
+Northern Kurdish,Armenian,8
+Chinese,Thao,8
+Middle Median,Armenian,8
+Arabic,Danish,8
+Arabic,Malagasy,8
+French,Basque,8
+Swedish,Estonian,8
+Spanish,Serbo-Croatian,8
+German,Georgian,8
+Oriya,Santali,8
+French,Afrikaans,8
+Frankish,Catalan,8
+Spanish,Yakan,8
+Chinese,Cebuano,8
+Persian,Sylheti,8
+Persian,Ossetian,8
+Persian,Egyptian,8
+Persian,Crimean Tatar,8
+German,Greek,8
+Arabic,Southern Altai,8
+Persian,Marathi,8
+Arabic,Sicilian,8
+Italian,Afar,8
+Portuguese,Chinese,8
+Spanish,Maquiritari,8
+Aramaic,Greek,8
+Spanish,Greek,8
+Spanish,Hungarian,8
+Aramaic,Persian,8
+Hindi,Thai,8
+Macedonian,Albanian,8
+English,Bikol Central,8
+Japanese,Palauan,8
+Malay,Sundanese,8
+Tagalog,Cebuano,8
+French,Frisian,8
+Latin,Vilamovian,8
+Japanese,Jeju,8
+Turkish,Dutch,8
+Latin,Scottish Gaelic,8
+Turkish,Spanish,8
+Turkish,Kabardian,8
+Lao,Chinese,8
+Czech,Ukrainian,8
+Malay,Acehnese,8
+Alemannic German,French,8
+Malay,Javanese,8
+Mingrelian,Georgian,8
+Malay,Kristang,8
+Akan,Sranan Tongo,7
+Akkadian,Sumerian,7
+French,Maltese,7
+Latin,Faroese,7
+Dutch,Latvian,7
+Hawaiian,Hawaiian Creole,7
+Sanskrit,Norwegian,7
+Azerbaijani,Udi,7
+Sanskrit,Kashmiri,7
+Sanskrit,Korean,7
+Sanskrit,Rajasthani,7
+Sanskrit,Lü,7
+Wiradhuri,English,7
+Spanish,Cuyunon,7
+Etruscan,Latin,7
+Russian,Inupiaq,7
+Russian,Catalan,7
+Sinhalese,English,7
+Assamese,Atong (India),7
+Romanian,Romani,7
+Hebrew,German,7
+Hebrew,Egyptian,7
+English,Slovene,7
+Hebrew,Spanish,7
+Samoan,English,7
+Sicilian,Italian,7
+Sanskrit,Cebuano,7
+Zulu,Afrikaans,7
+French,Manx,7
+Greenlandic,Danish,7
+Yoruba,Spanish,7
+Yucatec Maya,Spanish,7
+Persian,Kannada,7
+Italian,Georgian,7
+Persian,Gujarati,7
+Persian,Italian,7
+Piedmontese,Italian,7
+Italian,Aromanian,7
+Hindi,Sanskrit,7
+Spanish,Hebrew,7
+Spanish,Hopi,7
+Gothic,Catalan,7
+Hungarian,Macedonian,7
+English,Old Norse,7
+Hungarian,Turkish,7
+English,Gamilaraay,7
+Arabic,Marathi,7
+Spanish,Thai,7
+German,Faroese,7
+Arabic,Serbo-Croatian,7
+Pashto,Persian,7
+Pali,Northern Thai,7
+Spanish,Purepecha,7
+English,Inuktitut,7
+Old Tupi,Spanish,7
+Pali,Kannada,7
+Pennsylvania German,English,7
+Italian,Irish,7
+Chinese,Bikol Central,7
+Spanish,Sicilian,7
+Chinese,Kanakanabu,7
+English,Kannada,7
+Chagatai,Persian,7
+Polish,Chinese,7
+Spanish,Guerrero Amuzgo,7
+Portuguese,Malayalam,7
+Spanish,Irish,7
+Portuguese,Galician,7
+Catalan,French,7
+Finnish,Swedish,7
+Franco-Provençal,French,7
+Spanish,Limos Kalinga,7
+Spanish,Ladino,7
+Malayalam,English,7
+Meriam,Torres Strait Creole,7
+Occitan,Basque,7
+Nivkh,Ainu,7
+Czech,German,7
+Malay,Portuguese,7
+Tamil,Thai,7
+Tajik,Yagnobi,7
+French,Chinook Jargon,7
+Mon,Thai,7
+Mon,Eastern Pwo,7
+Swedish,Northern Sami,7
+Malay,Waray-Waray,7
+Malay,Urak Lawoi',7
+English,Chickasaw,7
+Manx,English,7
+French,Bambara,7
+Neapolitan,Italian,7
+German,Albanian,7
+Manchu,Nanai,7
+Amharic,Afar,7
+Thai,Shan,7
+Arabic,Baluchi,7
+Cornish,English,7
+Japanese,Macedonian,7
+Church Slavonic,Macedonian,7
+Javanese,English,7
+Low German,Westrobothnian,7
+Czech,English,7
+Lombard,Italian,7
+Kannada,English,7
+Dzongkha,English,7
+Latin,Malay,7
+Latin,Ladino,7
+Latin,Luxembourgish,7
+Turkish,Slovak,7
+Akan,English,6
+French,Nzadi,6
+Urdu,Telugu,6
+French,Scots,6
+Votic,Ingrian,6
+Frisian,Dutch,6
+Hiligaynon,Tagalog,6
+Lao,English,6
+Karelian,Finnish,6
+Japanese,Serbo-Croatian,6
+Marathi,Kannada,6
+English,Magahi,6
+Albanian,Greek,6
+Albanian,English,6
+Latin,Franco-Provençal,6
+Dutch,Unami,6
+Arabic,Tagalog,6
+Greek,Etruscan,6
+Arabic,Swedish,6
+Arabic,Sindhi,6
+Spanish,Czech,6
+Aramaic,Amharic,6
+Spanish,Isthmus Zapotec,6
+Narragansett,English,6
+Chinese,Zhuang,6
+Chagatai,Urdu,6
+Bulgarian,English,6
+Latin,Manx,6
+Catalan,Sardinian,6
+Hindi,Malayalam,6
+Persian,Zazaki,6
+Persian,Varhadi,6
+English,West Uvean,6
+Malay,Spanish,6
+Spanish,San Miguel el Grande Mixtec,6
+German,Sudovian,6
+Spanish,Yiddish,6
+Spanish,Pangasinan,6
+Spanish,Tausug,6
+Spanish,Seri,6
+Neapolitan,English,6
+Malagasy,English,6
+English,Jersey Dutch,6
+Sicilian,Albanian,6
+Ukrainian,Japanese,6
+Angloromani,English,6
+Amharic,Italian,6
+Persian,Tamil,6
+Sanskrit,Sindhi,6
+Sanskrit,Serbo-Croatian,6
+Armenian,Mingrelian,6
+Italian,Ladino,6
+Low German,Russian,6
+Czech,Slovak,6
+Low German,Faroese,6
+Azerbaijani,English,6
+English,Jeju,6
+Latin,Mirandese,6
+English,Hawaiian Creole,6
+Hebrew,Japanese,6
+Dutch,Korean,6
+Dutch,Finnish,6
+Japanese,Czech,6
+English,Frisian,6
+Norman,French,6
+Armenian,Persian,6
+Spanish,Turkish,6
+Italian,Indonesian,6
+Malay,Buginese,6
+Tamil,Burmese,6
+Old East Slavic,Estonian,6
+English,Tatar,6
+Parthian,Aramaic,6
+Telugu,Tamil,6
+Tamil,Tagalog,6
+German,Afrikaans,6
+Tocharian B,Tocharian A,6
+Persian,French,6
+Italian,Slovak,6
+Sanskrit,Manchu,6
+Arabic,Kabardian,6
+Italian,Latin,6
+Chinese,Korean,6
+Basque,Catalan,6
+Sanskrit,Arabic,6
+Arabic,Czech,6
+Arabic,Finnish,6
+German,Cimbrian,6
+Hebrew,Akkadian,6
+Russian,Southern Altai,6
+Italian,Occitan,6
+Arabic,Albanian,6
+Romanian,Ukrainian,6
+English,Oriya,6
+Chinese,Chinese Pidgin English,6
+Persian,Adyghe,6
+Urdu,Khowar,6
+Gamilaraay,English,6
+French,Lower Sorbian,6
+English,Bulgarian,6
+English,Broome Pearling Lugger Pidgin,6
+English,Azerbaijani,6
+Javanese,Sundanese,6
+Italian,Amharic,6
+Maltese,English,6
+Malay,Toba Batak,6
+Greek,Hawaiian,6
+Estonian,Finnish,6
+Xhosa,English,6
+Akkadian,Armenian,6
+Burmese,Rawang,6
+Portuguese,Hindi,6
+Portuguese,Kaingang,6
+Portuguese,Korean,6
+Portuguese,Lingala,6
+Canadian French,English,5
+Written Oirat,Manchu,5
+Estonian,Ingrian,5
+Greek,Hungarian,5
+Vietnamese,Jarai,5
+Javanese,Musi,5
+French,Ladino,5
+Portuguese,Bengali,5
+Portuguese,Czech,5
+French,Venetian,5
+French,Xârâcùù,5
+Gaulish,Catalan,5
+Portuguese,Norwegian,5
+Russian,Ainu,5
+English,Sotho,5
+Hebrew,Hungarian,5
+Chinese,Iu Mien,5
+Pali,Sanskrit,5
+Hungarian,Slovene,5
+Hungarian,Ukrainian,5
+Thai,Korean,5
+French,Assyrian Neo-Aramaic,5
+Lithuanian,Latvian,5
+Tagalog,Casiguran Dumagat Agta,5
+Russian,Shor,5
+Hebrew,Coptic,5
+English,Sindhi,5
+French,Ajië,5
+German,Ladin,5
+German,Latin,5
+German,Limburgish,5
+Finnish,Japanese,5
+Bambara,English,5
+Sanskrit,Catalan,5
+Old Norse,Korean,5
+Old Norse,Northern Sami,5
+Chinese,Lolopo,5
+Pali,Chinese,5
+Italian,Latvian,5
+Arabic,Madurese,5
+Swahili,French,5
+Swahili,Luo,5
+Sanskrit,Maranao,5
+English,Tajik,5
+Persian,Coptic,5
+Chickasaw,Choctaw,5
+English,Northern Ndebele,5
+English,Northern Sotho,5
+Prakrit,Gujarati,5
+German,Arabic,5
+German,Armenian,5
+Telugu,English,5
+Thai,Chong,5
+Aymara,Spanish,5
+Nupe,Hausa,5
+Nyunga,English,5
+Chinese,Puyuma,5
+Malay,Broome Pearling Lugger Pidgin,5
+Spanish,Tzotzil,5
+Norman,English,5
+Northern Sotho,Southern Ndebele,5
+Galibi Carib,Sranan Tongo,5
+Galician,Portuguese,5
+Latin,Kabyle,5
+Turkish,Bashkir,5
+Turkish,Belarusian,5
+Alemannic German,German,5
+Georgian,Chechen,5
+Latin,Sassarese,5
+Indonesian,Burmese,5
+Azerbaijani,Georgian,5
+Slovak,English,5
+Slovene,Friulian,5
+Spanish,Ayutla Mixtec,5
+Spanish,Buhi'non Bikol,5
+Sanskrit,Santali,5
+Sanskrit,Sylheti,5
+Persian,Parthian,5
+Persian,Phalura,5
+Persian,Spanish,5
+Hindi,Italian,5
+Egyptian,Arabic,5
+Latin,Aramaic,5
+Punjabi,Kashmiri,5
+Ge'ez,Tigrinya,5
+French,Farefare,5
+Tok Pisin,Sursurunga,5
+Tuareg,Hausa,5
+Ukrainian,Korean,5
+Asturian,Spanish,5
+Swahili,Shona,5
+Malay,Afrikaans,5
+Malay,Balinese,5
+Arabic,Mwani,5
+Spanish,Neapolitan,5
+Arabic,Occitan,5
+Spanish,Pochutec,5
+Spanish,West Albay Bikol,5
+Spanish,Western Highland Chatino,5
+Spanish,Xicotepec de Juárez Totonac,5
+Spanish,Yaqui,5
+Spanish,Sayula Popoluca,5
+Spanish,Russian,5
+Malay,Hiligaynon,5
+Malay,Japanese,5
+Malay,Khmer,5
+Malay,Ngaju,5
+Spanish,Mansaka,5
+Aramaic,Tigrinya,5
+Portuguese,Tamil,5
+Polish,French,5
+Polish,German,5
+Latin,Low German,5
+Japanese,Afrikaans,5
+Bulgarian,Albanian,5
+Bulgarian,Hungarian,5
+Hebrew,Persian,5
+Central Kurdish,Persian,5
+Aramaic,Turoyo,5
+Greek,Slovene,5
+English,Nauruan,5
+Chinese,White Hmong,5
+Mongolian,Buryat,5
+Spanish,Ibanag,5
+Spanish,Iriga Bicolano,5
+Spanish,Latin,5
+Spanish,Libon Bikol,5
+Spanish,Highland Totonac,5
+Aramaic,Aghwan,5
+Greek,Mingrelian,5
+Aramaic,Chinese,5
+Aramaic,Latin,5
+Dutch,Yiddish,5
+Latin,Estonian,5
+Albanian,Italian,5
+Bulgarian,Turkish,5
+Burmese,Khmer,5
+English,Manipuri,5
+English,Mohawk,5
+Spanish,Chicahuaxtla Triqui,5
+Spanish,Chiquihuitlán Mazatec,5
+Aramaic,Tigre,5
+Akan,Farefare,5
+Kazakh,Chinese,5
+English,Afar,5
+English,Akan,5
+Khotanese,Tocharian B,5
+Konkani,English,5
+Vietnamese,Korean,5
+Vietnamese,Thai,5
+Hindi,French,5
+French,Neapolitan,5
+French,Piedmontese,5
+Xhosa,Zulu,5
+French,Mi'kmaq,5
+Yoruba,Igbo,4
+Zhuang,Chinese,4
+Yoruba,Gun,4
+Yoruba,Baatonum,4
+Yoruba,Nigerian Pidgin,4
+Korean,French,4
+Yiddish,Czech,4
+Japanese,Swahili,4
+Japanese,Tsou,4
+English,Asturian,4
+English,Banoni,4
+English,Central Melanau,4
+French,Telugu,4
+Written Oirat,Tuvan,4
+Italian,Crimean Tatar,4
+Italian,Dalmatian,4
+Malay,Yakan,4
+Spanish,Eastern Bontoc,4
+Spanish,Faroese,4
+Aramaic,Coptic,4
+Spanish,Mapudungun,4
+Spanish,Masbate Sorsogon,4
+Spanish,Matigsalug Manobo,4
+Spanish,Miraya Bikol,4
+English,Yurok,4
+Spanish,Murui Huitoto,4
+Spanish,Indonesian,4
+Greek,Malay,4
+Chinook Jargon,Tlingit,4
+Marathi,Hindi,4
+Mexican Spanish,Portuguese,4
+English,Mon,4
+Greek,Abkhaz,4
+Greek,Amharic,4
+Malay,Dairi Batak,4
+Malay,French,4
+Czech,Belarusian,4
+Malay,Mansaka,4
+Malay,Masbatenyo,4
+Chuvash,Eastern Mari,4
+Greek,Prakrit,4
+Greek,Sicilian,4
+Chinese,Yami,4
+Chinese Pidgin English,English,4
+Mozarabic,Spanish,4
+Nepali,Sherpa,4
+Greenlandic,English,4
+Spanish,Taos,4
+Spanish,Teojomulco Chatino,4
+Arabic,Maore Comorian,4
+Arabic,Moore,4
+Gothic,Latin,4
+Spanish,Northern Catanduanes Bicolano,4
+Spanish,Papantla Totonac,4
+Arabic,Russian,4
+Spanish,Polish,4
+Spanish,Waray Sorsogon,4
+Spanish,Yucatec Maya,4
+Spanish,Yurok,4
+Arabic,Latvian,4
+Finnish,Skolt Sami,4
+German,Swahili,4
+German,Thai,4
+Spanish,Sassarese,4
+Slovene,Gottscheerish,4
+Somali,English,4
+Sanskrit,Sundanese,4
+Sanskrit,Vaghri,4
+Serbo-Croatian,Turkish,4
+Arabic,Khmer,4
+German,Old Ruthenian,4
+English,Kashmiri,4
+English,Lingala,4
+English,Luxembourgish,4
+Italian,Friulian,4
+Indonesian,Nalca,4
+Indonesian,West Makian,4
+Chinese,Salar,4
+Chinese,Tibetan,4
+Northern Kurdish,Turkish,4
+Indonesian,Indonesian Bajau,4
+Sanskrit,Finnish,4
+Sanskrit,Irish,4
+Sanskrit,Malvi,4
+Low German,Frisian,4
+Low German,Ukrainian,4
+Luganda,English,4
+German,Upper Sorbian,4
+German,Urdu,4
+Spanish,Zacatepec Chatino,4
+Sanskrit,Manipuri,4
+Occitan,English,4
+Chinese,Nung,4
+Chinese,Portuguese,4
+Chinese,Rukai,4
+Old East Slavic,Lithuanian,4
+Russian,Votic,4
+Tahitian,English,4
+Tai Nüa,Chinese,4
+German,Hunsrik,4
+Arabic,German,4
+Arabic,Gujarati,4
+Swedish,French,4
+Tagalog,Alangan,4
+Low German,Czech,4
+Bambara,Fula,4
+Sanskrit,Dutch,4
+Old Norse,Latvian,4
+Thai,Gong,4
+French,Amharic,4
+French,Aragonese,4
+Italian,Thai,4
+Italian,Vietnamese,4
+Danish,Dutch,4
+Danish,German,4
+English,Kumak,4
+Italian,Sabir,4
+Louisiana Creole French,English,4
+Bengali,Bodo (India),4
+Russian,Nivkh,4
+Russian,Ossetian,4
+Russian,Slovene,4
+Russian,Ter Sami,4
+Russian,Tlingit,4
+Russian,Gagauz,4
+Russian,Greek,4
+Russian,Kildin Sami,4
+English,Sidamo,4
+Russian,Mingrelian,4
+German,Central Franconian,4
+Arabic,Bakhtiari,4
+Thai,White Hmong,4
+Tibetan,Mongghul,4
+Tok Pisin,Ankave,4
+Georgian,Udi,4
+Tat,Azerbaijani,4
+Persian,Aghwan,4
+Persian,Assamese,4
+Hungarian,Finnish,4
+Chinese,Hlai,4
+Breton,English,4
+Russian,Bezhta,4
+Hebrew,Judeo-Italian,4
+Turkish,Finnish,4
+French,Garifuna,4
+Dutch,Bourguignon,4
+Latin,Scots,4
+Daur,Solon,4
+English,Inupiaq,4
+Italian,Sicilian,4
+Persian,Burmese,4
+Persian,Dutch,4
+Persian,Malayalam,4
+Persian,Mongolian,4
+Prakrit,Sanskrit,4
+Puerto Rican Spanish,English,4
+Rapa Nui,English,4
+Romani,Dutch,4
+Romani,English,4
+Turkish,Kazakh,4
+Turkish,Kyrgyz,4
+Georgian,Aghwan,4
+French,Fula,4
+Turkish,Mingrelian,4
+Tok Pisin,English,4
+Transylvanian Saxon,Romanian,4
+Amis,Kavalan,4
+Ancient Macedonian,Albanian,4
+Arabic,Abkhaz,4
+Latin,Maltese,4
+Japanese,Burmese,4
+Japanese,Catalan,4
+English,Haitian Creole,4
+Romanian,Bulgarian,4
+Romanian,Serbo-Croatian,4
+Persian,Rajasthani,4
+Cebuano,Chinese,4
+Portuguese,Sinhalese,4
+Japanese,Kanakanabu,4
+Japanese,Malay,4
+Latin,Egyptian,4
+English,Dzongkha,4
+Turkish,Portuguese,4
+Alemannic German,English,4
+Turkish,Swedish,4
+English,Samoan,4
+Powhatan,English,4
+Polish,Hungarian,4
+Polish,Korean,4
+Catalan,Sassarese,4
+Venetian,Slovene,4
+French,Lombard,4
+French,Urdu,4
+Viennese German,Hungarian,4
+Vietnamese,French,4
+Ukrainian,Russian,4
+Unami,English,4
+Urdu,Hindi,4
+Urdu,Marathi,4
+Vietnamese,Lao,4
+Afrikaans,Tsonga,4
+Vietnamese,Tày,4
+Wastek,Nahuatl,4
+French,Northern Kurdish,4
+Akkadian,English,4
+Uzbek,Russian,4
+Portuguese,German,4
+Caló,Catalan,4
+Hindi,Magahi,4
+English,Pohnpeian,4
+Portuguese,Gujarati,4
+Portuguese,Kannada,4
+Hindi,Chinese,4
+Yiddish,Spanish,4
+Afrikaans,Northern Ndebele,4
+Afrikaans,Northern Sotho,4
+Afrikaans,Italian,4
+Yagara,English,4
+Abkhaz,Georgian,3
+Yao,Chichewa,3
+Yiddish,Romanian,3
+Xianbei,Chinese,3
+Written Oirat,Southern Altai,3
+Akkadian,Assyrian Neo-Aramaic,3
+French,Upper Sorbian,3
+Urartian,Armenian,3
+Urdu,Arabic,3
+Urdu,Chinese,3
+Urdu,Dhivehi,3
+Urdu,Kashmiri,3
+Urdu,Persian,3
+French,Hindi,3
+French,Kongo,3
+English,Bengali,3
+Latin,Aromanian,3
+Latin,Belarusian,3
+Dutch,Sundanese,3
+Dutch,Tamil,3
+English,Hopi,3
+English,Northern Sami,3
+Quechua,Portuguese,3
+Romani,Czech,3
+Romanian,Turkish,3
+Central Franconian,German,3
+Chagatai,Turkish,3
+Persian,Portuguese,3
+Persian,Prakrit,3
+Persian,Swahili,3
+Persian,Tajik,3
+Persian,Tibetan,3
+Central Atlas Tamazight,Arabic,3
+Portuguese,Romanian,3
+Portuguese,Russian,3
+Burmese,Lü,3
+Portuguese,Swedish,3
+English,Palauan,3
+Hungarian,Japanese,3
+Hebrew,Portuguese,3
+Hebrew,Swedish,3
+Romansch,Alemannic German,3
+Russian,Adyghe,3
+Russian,Burmese,3
+Russian,Danish,3
+Hebrew,French,3
+Hebrew,Georgian,3
+Persian,Catalan,3
+Chinese,Atayal,3
+Persian,Judeo-Tat,3
+Persian,Khowar,3
+English,Northern East Cree,3
+English,Northern Kurdish,3
+Belarusian,Latgalian,3
+Russian,Solon,3
+Hebrew,Judeo-Tat,3
+Russian,Indonesian,3
+Bengali,Thai,3
+Russian,Khmer,3
+Russian,Lezgi,3
+Hebrew,Assyrian Neo-Aramaic,3
+English,Sinhalese,3
+Russian,Mazanderani,3
+Hungarian,Yiddish,3
+Hurrian,Armenian,3
+Icelandic,Dutch,3
+Pashto,Phalura,3
+Chinese,Dutch,3
+English,Okinawan,3
+Sanskrit,Danish,3
+Haitian Creole,French,3
+Hausa,Arabic,3
+Hausa,Bura,3
+Ilocano,English,3
+Old Tupi,French,3
+Ossetian,Georgian,3
+Pali,Dhivehi,3
+Pali,Japanese,3
+Pali,Tocharian B,3
+Belarusian,Polish,3
+Belarusian,Russian,3
+Belarusian,Yiddish,3
+Bengali,Arabic,3
+Bengali,Assamese,3
+Bavarian,Serbo-Croatian,3
+Sanskrit,Greek,3
+Bactrian,Persian,3
+Balinese,English,3
+Guyanese Creole English,English,3
+Norwegian,Japanese,3
+Occitan,Asturian,3
+Chinese,Old Turkic,3
+Ojibwe,English,3
+Okinawan,English,3
+Old Median,Greek,3
+Old Norse,Czech,3
+Réunion Creole French,French,3
+Hawaiian,Japanese,3
+Sanskrit,Acehnese,3
+Basque,Galician,3
+Sanskrit,Czech,3
+Southeastern Korean,Japanese,3
+Armenian,Central Kurdish,3
+Spanish,Central Sierra Miwok,3
+Assamese,Bodo (India),3
+Asturian,English,3
+Sardinian,Italian,3
+Scottish Gaelic,Irish,3
+Serbo-Croatian,Aromanian,3
+Serbo-Croatian,Japanese,3
+Indonesian,Laboya,3
+Chinese,Spanish,3
+Norman,Sicilian,3
+Northern Sami,Finnish,3
+Norwegian,Dutch,3
+Norwegian,French,3
+Hausa,Fula,3
+Greek,Old Nubian,3
+English,Tulu,3
+English,Unami,3
+Greek,Romagnol,3
+Greek,Slovak,3
+Mongolian,Japanese,3
+Mongolian,Kazakh,3
+Mongolian,Russian,3
+Musi,Indonesian,3
+Ndonga,English,3
+Nepali,Dzongkha,3
+Armenian,Romani,3
+Siraya,Chinese,3
+Slovak,Polish,3
+Slovene,Hungarian,3
+Sotho,English,3
+Arabic,Welsh,3
+Arabic,Yiddish,3
+Aragonese,Catalan,3
+English,Xârâcùù,3
+Greek,Megleno-Romanian,3
+Italian,Armenian,3
+Choctaw,French,3
+Maori,Hawaiian,3
+Massachusett,English,3
+Mazanderani,Persian,3
+Minangkabau,Malay,3
+Inupiaq,English,3
+English,Mongolian,3
+Greek,Tamil,3
+Spanish,Choctaw,3
+Spanish,Copainalá Zoque,3
+Spanish,Jemez,3
+Arabic,Turoyo,3
+Spanish,Kaqchikel,3
+Spanish,Lacandon,3
+Spanish,Latvian,3
+Estonian,Latvian,3
+Italian,Corsican,3
+Coptic,Old Nubian,3
+Malay,Tamil,3
+Malay,Tetum,3
+Malayalam,Japanese,3
+Malayalam,Malay,3
+Malayalam,Portuguese,3
+Manchu,Daur,3
+Manchu,Solon,3
+Irish,Old Norse,3
+Gothic,Albanian,3
+Gothic,Church Slavonic,3
+Arabic,Ossetian,3
+Spanish,Sabir,3
+Greek,Asturian,3
+Greek,Belarusian,3
+Even,Southern Yukaghir,3
+Malay,Hindi,3
+Malay,Korean,3
+Malay,Maguindanao,3
+Malay,Nias,3
+Italian,Assyrian Neo-Aramaic,3
+English,Wallisian,3
+Spanish,Malay,3
+English,ǃXóõ,3
+Estonian,English,3
+Italian,Lithuanian,3
+Sranan Tongo,Saramaccan,3
+Sumerian,English,3
+Sundanese,Betawi,3
+Frankish,Bourguignon,3
+German,Persian,3
+German,Sicilian,3
+Malay,Banjarese,3
+Malay,Bau Bidayuh,3
+Malay,Brooke's Point Palawano,3
+English,Louisiana Creole French,3
+Italian,Gallurese,3
+Spanish,Tepeuxila Cuicatec,3
+Spanish,Slovak,3
+Spanish,Swedish,3
+Arabic,Mazanderani,3
+German,Galician,3
+German,Indonesian,3
+Arabic,Gagauz,3
+Swedish,Dutch,3
+Swedish,German,3
+Swedish,Lule Sami,3
+Swedish,Pite Sami,3
+Swedish,Portuguese,3
+Swedish,Serbo-Croatian,3
+Arabic,Chechen,3
+Arabic,Domari,3
+Czech,Hungarian,3
+Czech,Korean,3
+Czech,Slovene,3
+Low German,Kashubian,3
+Low German,Polish,3
+German,Low German,3
+Tamil,Prakrit,3
+Taroko,Chinese,3
+Arabic,Chagatai,3
+Dhivehi,English,3
+Latin,Swahili,3
+Latin,Vietnamese,3
+Ligurian,Spanish,3
+Dacian,Latin,3
+Danish,French,3
+Lithuanian,Ukrainian,3
+Fon,English,3
+Tagalog,Hiligaynon,3
+Tagalog,Japanese,3
+Tagalog,Mag-Anchi Ayta,3
+Frankish,Norman,3
+Turkish,Ossetian,3
+Turkish,Polish,3
+Anyi,French,3
+Turkish,Chinese,3
+Latin,Neapolitan,3
+Dutch,Aukan,3
+Dutch,Catalan,3
+Dutch,Cia-Cia,3
+Dutch,Czech,3
+English,Javanese,3
+Frankish,Italian,3
+Thai,Malay,3
+Thai,Mon,3
+Thai,Northern Thai,3
+Tigrinya,Tigre,3
+German,Livonian,3
+Akkadian,Ugaritic,3
+Alanic,Hungarian,3
+Tuvan,English,3
+French,Kusaal,3
+Galibi Carib,English,3
+Galibi Carib,Garifuna,3
+Japanese,Galician,3
+Latin,Leonese,3
+Japanese,Atayal,3
+English,Guugu Yimidhirr,3
+Georgian,Ingush,3
+Turkish,German,3
+Turkish,Korean,3
+Turkish,Latin,3
+French,Faroese,3
+French,Franco-Provençal,3
+Written Oirat,Chinese,3
+Yoruba,Nupe,3
+Afrikaans,Japanese,3
+Yiddish,Japanese,3
+Japanese,Persian,3
+Karelian,Kildin Sami,3
+Khmer,Japanese,3
+English,Ajië,3
+Korean,Arabic,3
+Korean,Finnish,3
+Japanese,Irish,3
+Afrikaans,Spanish,3
+Walloon,French,3
+Wolof,English,3
+Wolof,French,3
+French,Seychellois Creole,3
+Portuguese,Vietnamese,3
+Hebrew,Urdu,3
+Hiligaynon,Cebuano,3
+Hiligaynon,Chavacano,3
+English,S'gaw Karen,3
+Catalan,Asturian,3
+Catalan,Japanese,3
+Burmese,S'gaw Karen,3
+Portuguese,Krio,3
+Portuguese,Mwani,3
+Javanese,Banjarese,3
+Javanese,Betawi,3
+Javanese,Thai,3
+Kannada,Marathi,3
+English,Breton,3
+French,South Slavey,3
+Acehnese,Indonesian,2
+Hindi,Mauritian Creole,2
+Marathi,Gujarati,2
+Swahili,Norwegian,2
+Swahili,Seychellois Creole,2
+German,Saterland Frisian,2
+Hindi,Portuguese,2
+Finnish,Karelian,2
+Marshallese,Japanese,2
+Hindi,Rohingya,2
+Arabic,Irish,2
+Mende,Krio,2
+Swedish,Karelian,2
+Hindi,Spanish,2
+Meroitic,Old Nubian,2
+"ru,uk",English,2
+Mexican Spanish,Cebuano,2
+Hindi,Swedish,2
+Swedish,Korean,2
+Hindi,Urdu,2
+Pipil,Spanish,2
+Arabic,Eastern Maninkakan,2
+Arabic,Farefare,2
+German,Mòcheno,2
+Yup'ik,English,2
+Pohnpeian,Chuukese,2
+Fon,Sranan Tongo,2
+Franco-Provençal,Italian,2
+Tagalog,Pangasinan,2
+Polish,Bulgarian,2
+Tai Nüa,Pela,2
+Polish,East Central German,2
+Tajik,English,2
+Tamil,Bikol Central,2
+Inuvialuktun,Hawaiian,2
+Japanese,Yonaguni,2
+Iranian,Armenian,2
+Tamil,Cebuano,2
+Javanese,Banyumasan,2
+Javanese,Burmese,2
+Frankish,Spanish,2
+Polish,Low German,2
+English,Mòcheno,2
+Javanese,Maranao,2
+Javanese,Osing,2
+Javanese,Tagalog,2
+German,Irish,2
+Javanese,Tengger,2
+Tamil,Portuguese,2
+Polish,Portuguese,2
+Tamil,Telugu,2
+Mon,Khmer,2
+Judeo-Arabic,Hebrew,2
+Jurchen,Korean,2
+Tashelhit,Arabic,2
+Tashelhit,French,2
+Tatar,Chuvash,2
+Chinese,Waray-Waray,2
+Kalo Finnish Romani,Finnish,2
+Catalan,Gallurese,2
+English,Alemannic German,2
+English,Alutiiq,2
+Catalan,German,2
+Catalan,Italian,2
+English,Assamese,2
+Tatar,Erzya,2
+English,Basque,2
+Tatar,Russian,2
+Polish,Silesian,2
+Kannada,Telugu,2
+Chinook Jargon,Squamish,2
+Mongolian,Abkhaz,2
+Taíno,Papiamentu,2
+Taíno,Portuguese,2
+Mongolian,Evenki,2
+Portuguese,Afrikaans,2
+Portuguese,Apalaí,2
+Telugu,Hindi,2
+Portuguese,Assamese,2
+Portuguese,Assyrian Neo-Aramaic,2
+Telugu,Malayalam,2
+English,Bwatoo,2
+Arabic,Basque,2
+Japanese,Paiwan,2
+Portuguese,Bulgarian,2
+Portuguese,Corsican,2
+Mongolian,Solon,2
+Arabic,Bhojpuri,2
+Portuguese,Finnish,2
+Portuguese,Greek,2
+Mozarabic,Catalan,2
+Karachay-Balkar,Abkhaz,2
+Arabic,Buginese,2
+Portuguese,Guinea-Bissau Creole,2
+Kashubian,Low German,2
+Kavalan,Chinese,2
+Munsee,Jersey Dutch,2
+Kazakh,English,2
+Burmese,Rakhine,2
+Arabic,Bulgarian,2
+Nahuatl,French,2
+Kazakh,Russian,2
+Arabic,Burushaski,2
+Thai,Arabic,2
+Arabic,Afrikaans,2
+French,Azerbaijani,2
+Hindi,Kashmiri,2
+French,Bwatoo,2
+Arabic,Assamese,2
+Arabic,Asturian,2
+Khoekhoe,English,2
+Hindi,Kolami,2
+Arabic,Avar,2
+Egyptian,Spanish,2
+Elamite,Persian,2
+Navajo,English,2
+Thai,Saek,2
+English,Alabama,2
+Ndonga,Afrikaans,2
+Thai,Thavung,2
+Khotanese,Tocharian A,2
+Thracian,Romanian,2
+Tibetan,French,2
+Tigrinya,Arabic,2
+English,Quiripi,2
+Kimbundu,English,2
+Tigrinya,English,2
+Tikopia,Anuta,2
+French,Choctaw,2
+Kipchak,Romanian,2
+Nepali,Japanese,2
+Georgian,Ukrainian,2
+Nepali,Newar,2
+Kituba,Nzadi,2
+German,Assyrian Neo-Aramaic,2
+Kongo,English,2
+Amharic,Tigrinya,2
+Indonesian,Javanese,2
+Portuguese,Irish,2
+Antillean Creole,English,2
+Portuguese,Karajá,2
+Tsonga,Portuguese,2
+Portuguese,Khmer,2
+Turkish,Catalan,2
+Indonesian,Tetum,2
+Turkish,Gagauz,2
+American English,French,2
+Korean,Spanish,2
+Georgian,Azerbaijani,2
+Georgian,Chinese,2
+Amharic,Kachama-Ganjule,2
+Turkish,Japanese,2
+Gaulish,Occitan,2
+Portuguese,Papiamentu,2
+Ge'ez,English,2
+Portuguese,Polish,2
+Ge'ez,Tigre,2
+Turkish,Tamil,2
+Turkish,Tatar,2
+Hiligaynon,Chinese,2
+Turkish,Tigre,2
+Turkish,Turoyo,2
+Kyrgyz,Chinese,2
+Kyrgyz,English,2
+Turkish,Yiddish,2
+Ukrainian,Hungarian,2
+French,Kumak,2
+Chinese,Taroko,2
+Galician,English,2
+Ladino,Greek,2
+Hindi,Finnish,2
+Gascon,Basque,2
+Umbrian,Latin,2
+Portuguese,Punjabi,2
+Lao,Burmese,2
+Upper Sorbian,East Central German,2
+Norn,Scots,2
+Lao,White Hmong,2
+Upper Sorbian,German,2
+Latin,Alemannic German,2
+Urdu,Assamese,2
+Urdu,Gujarati,2
+Portuguese,Seychellois Creole,2
+Urdu,Kolami,2
+Northern Kurdish,English,2
+Northern Kurdish,Lishana Deni,2
+Urdu,Polish,2
+Northern Sami,English,2
+Northern Sami,Swedish,2
+English,Cimbrian,2
+English,Corsican,2
+Friulian,Italian,2
+Northern Thai,Thai,2
+Bunun,Chinese,2
+Friulian,Serbo-Croatian,2
+French,Jarai,2
+Japanese,Lao,2
+Norwegian,Finnish,2
+Burmese,Lao,2
+French,Kabyle,2
+English,Big Nambas,2
+Indonesian,Amahai,2
+Uyghur,English,2
+Uzbek,English,2
+Akkadian,Persian,2
+Indonesian,As,2
+Indonesian,Asilulu,2
+Valencian,Spanish,2
+Venetian,English,2
+Latin,Church Slavonic,2
+Dutch,Scots,2
+Dutch,Sinhalese,2
+Indonesian,Batuley,2
+Venetian,French,2
+French,Malecite-Passamaquoddy,2
+Indonesian,Japanese,2
+Dutch,Ukrainian,2
+French,Wallisian,2
+Norwegian,Kven,2
+Norwegian,Latvian,2
+Latin,Etruscan,2
+Afrikaans,Tswana,2
+Aghwan,Udi,2
+Ainu,English,2
+Dutch,Lingala,2
+Norwegian,Spanish,2
+Norwegian,Swedish,2
+Vietnamese,Tai Dam,2
+Welsh,Irish,2
+Dutch,Minangkabau,2
+Wemba-Wemba,English,2
+Occitan,Bourguignon,2
+West Flemish,English,2
+Dutch,Saramaccan,2
+French,Tai Dam,2
+Latin,Gaulish,2
+Latin,Hawaiian,2
+Yiddish,Polish,2
+English,Hiligaynon,2
+Occitan,Sabir,2
+Yiddish,Russian,2
+French,Mohawk,2
+Japanese,Cebuano,2
+Chinese,Okinawan,2
+Japanese,German,2
+Japanese,Greek,2
+Japanese,Hawaiian Creole,2
+Chinese,Paiwan,2
+Yami,Chinese,2
+Dutch,Hebrew,2
+Chinese,Pela,2
+Yiddish,Swedish,2
+Zulu,Xhosa,2
+French,Old Norse,2
+Chinese,Saisiyat,2
+Yiddish,Bavarian,2
+Punic,Sardinian,2
+Punjabi,Hindi,2
+Purepecha,Spanish,2
+Rioplatense Spanish,English,2
+Old East Slavic,Latgalian,2
+Old East Slavic,Livvi,2
+Romanian,Aromanian,2
+Old East Slavic,Old Norse,2
+Romanian,German,2
+English,Greenlandic,2
+English,Gujarati,2
+Romanian,Italian,2
+Romanian,Korean,2
+Romanian,Macedonian,2
+Romanian,Slovak,2
+British English,Yoruba,2
+Dutch,Arabic,2
+Old Norse,Catalan,2
+Old Norse,German,2
+Old Norse,Greenlandic,2
+Dutch,Crimean Tatar,2
+Buginese,Makasar,2
+Icelandic,German,2
+Latin,Parthian,2
+Latin,Persian,2
+Hebrew,Norwegian,2
+Danish,Low German,2
+Hebrew,Polish,2
+Icelandic,Swedish,2
+Hebrew,Romanian,2
+Igbo,Igala,2
+Hebrew,Ukrainian,2
+Bulgarian,Megleno-Romanian,2
+English,Inari Sami,2
+Bulgarian,Russian,2
+Romanian,Yiddish,2
+Marathi,Tamil,2
+Rukai,Chinese,2
+Italian,Tigre,2
+Italian,Tigrinya,2
+Ilocano,Hawaiian,2
+Russian,Aleut,2
+Betawi Kota,Indonesian,2
+Ilocano,Ivatan,2
+Old Norse,Low German,2
+Betawi Udik,Indonesian,2
+Old Norse,Occitan,2
+Latin,Telugu,2
+Latin,Thai,2
+Old Norse,Pite Sami,2
+Bislama,English,2
+Old Norse,Spanish,2
+Brazilian Portuguese,Chinese,2
+Chinese,Lao,2
+English,South Slavey,2
+Hebrew,Indonesian,2
+Hebrew,Irish,2
+Hebrew,Latin,2
+Russian,Hunzib,2
+Bengali,Hindi,2
+Bengali,Rohingya,2
+Russian,Irish,2
+Russian,Karakalpak,2
+Laz,Armenian,2
+Old Norse,Swedish,2
+Old Norse,Welsh,2
+Leonese,Spanish,2
+Ligurian,Catalan,2
+Russian,Komi-Permyak,2
+Ligurian,Italian,2
+English,Sicilian,2
+Old Tupi,English,2
+English,Sikaiana,2
+English,Somali,2
+Russian,Omok,2
+Russian,Pashto,2
+Lingao,Chinese,2
+Lithuanian,English,2
+Bavarian,German,2
+Old Turkic,Khitan,2
+Beja,Arabic,2
+Belarusian,English,2
+Russian,Ubykh,2
+Danish,Japanese,2
+Danish,Korean,2
+Russian,Võro,2
+Sabir,English,2
+Oromo,Harari,2
+Hausa,Kanuri,2
+Livonian,Latgalian,2
+Ossetian,Adyghe,2
+Lombard,English,2
+Lombard,French,2
+Hawaiian Creole,English,2
+Banjarese,Indonesian,2
+Basque,Asturian,2
+Sanskrit,Bikol Central,2
+Sanskrit,Dogri,2
+Pa'o Karen,Shan,2
+English,Ternate,2
+Hausa,Baatonum,2
+Hausa,Igbo,2
+Sanskrit,French,2
+Sanskrit,German,2
+Italian,Piedmontese,2
+Sanskrit,Icelandic,2
+Sanskrit,Kapampangan,2
+Azerbaijani,Assyrian Neo-Aramaic,2
+English,Ilocano,2
+Azerbaijani,Budukh,2
+Low German,Belarusian,2
+Austrian German,Czech,2
+Austrian German,Macedonian,2
+Chinese,Ilocano,2
+Chinese,Italian,2
+Chinese,Kapampangan,2
+Chinese,Karao,2
+Avestan,Japanese,2
+Gullah,English,2
+Gutnish,Finnish,2
+English,Taos,2
+Aymara,English,2
+Aymara,Quechua,2
+Sanskrit,Russian,2
+Czech,Russian,2
+Pali,Tamil,2
+Papiamentu,Dutch,2
+Sanskrit,Tausug,2
+Low German,Polabian,2
+Low German,Scanian,2
+Low German,Yiddish,2
+Sanskrit,Shan,2
+Sanskrit,Vietnamese,2
+Lunfardo,Portuguese,2
+Aromanian,Serbo-Croatian,2
+Hungarian,Spanish,2
+Aromanian,Turkish,2
+Lü,Chinese,2
+Assamese,Rabha,2
+Maasai,English,2
+Asturian,Galician,2
+Atayal,Chinese,2
+Sardinian,Catalan,2
+Icelandic,Danish,2
+Scots,Irish,2
+Italian,Ladin,2
+Icelandic,Finnish,2
+Serbo-Croatian,Balkan Romani,2
+Serbo-Croatian,Basque,2
+Parthian,Greek,2
+Serbo-Croatian,Czech,2
+Serbo-Croatian,Dzongkha,2
+Pashto,English,2
+Serbo-Croatian,Italian,2
+Macushi,English,2
+Serbo-Croatian,Ladino,2
+Serbo-Croatian,Latvian,2
+Seroa,Xhosa,2
+Persian,Ahirani,2
+Shambala,Swahili,2
+Armenian,Ossetian,2
+Persian,Awadhi,2
+Armenian,Tat,2
+Aromanian,Albanian,2
+Malagasy,Finnish,2
+Malagasy,French,2
+Malagasy,Norwegian,2
+Aromanian,Romanian,2
+Sinhalese,Burmese,2
+Malay,Aklanon,2
+Gujarati,Hindi,2
+Malay,Asi,2
+Gujarati,Swahili,2
+Malay,Belait,2
+Malay,Bilba,2
+Slovak,Czech,2
+Malay,Bintulu,2
+Slovak,Korean,2
+Chinese,French,2
+Slovene,English,2
+English,Limburgish,2
+Chinese,Hawaiian,2
+English,Lower Sorbian,2
+Spanish,Alcozauca Mixtec,2
+English,Lushootseed,2
+English,Occitan,2
+Spanish,Assyrian Neo-Aramaic,2
+Italian,Faroese,2
+Spanish,Aymara,2
+Hungarian,French,2
+Armenian,Chechen,2
+Armenian,Hebrew,2
+Hungarian,German,2
+Armenian,Khinalug,2
+Spanish,Binukid,2
+Spanish,Capiznon,2
+Hungarian,Lithuanian,2
+Chinese,Hiligaynon,2
+Persian,Burushaski,2
+Malay,Higaonon,2
+Spanish,Chachi,2
+Spanish,Chickasaw,2
+Greek,Swahili,2
+Malay,Italian,2
+Greek,Zazaki,2
+Cree,English,2
+Aramaic,Sabaean,2
+Arawak,Spanish,2
+English,Tiwi,2
+Greek,Romani,2
+Cumanagoto,Spanish,2
+Greek,Samoan,2
+Armenian,Aramaic,2
+Spanish,Dupaningan Agta,2
+Aramaic,Assyrian Neo-Aramaic,2
+Aramaic,Central Kurdish,2
+Czech,French,2
+Aramaic,English,2
+Chinese,Bunun,2
+Malay,Karo Batak,2
+Aramaic,Malayalam,2
+Persian,Gagauz,2
+Spanish,Higaonon,2
+Malay,Lampung Api,2
+Persian,German,2
+Persian,Indonesian,2
+Persian,Japanese,2
+Persian,Kachchi,2
+Arabic,Ukrainian,2
+Persian,Korean,2
+Malay,Macanese,2
+Malay,Mandar,2
+English,Wiradhuri,2
+Persian,Ladino,2
+English,Woleaian,2
+Malay,Minangkabau,2
+Greek,Meroitic,2
+Persian,Lezgi,2
+Greek,Messapic,2
+Spanish,Ibatan,2
+Malay,Polish,2
+Persian,Maithili,2
+Malay,Rembong,2
+Spanish,Jicarilla,2
+Arabic,Telugu,2
+Estonian,Livonian,2
+Malay,Simeulue,2
+Estonian,Votic,2
+Hlai,Chinese,2
+Greek,Ladino,2
+English,Western Apache,2
+Greek,Estonian,2
+Hungarian,Chinese,2
+English,Marathi,2
+English,Martuthunira,2
+Greek,Gagauz,2
+English,Yogad,2
+Spanish,Palauan,2
+Italian,Asturian,2
+Spanish,Paraguayan Guaraní,2
+Italian,Bavarian,2
+Italian,Belarusian,2
+Italian,Bulgarian,2
+Arabic,Oriya,2
+Arabic,Polish,2
+Arabic,Sanskrit,2
+Common Turkic,Mongolian,2
+Arabic,Sardinian,2
+Coptic,English,2
+Corsican,English,2
+Central Dusun,Malay,2
+Malay,Tae',2
+Gothic,Spanish,2
+Malay,Tiruray,2
+Malay,Vietnamese,2
+Tibetan,Japanese,2
+Central Kurdish,Northern Kurdish,2
+Spanish,San Juan Guelavía Zapotec,2
+Malay,Yogad,2
+Chagatai,Bashkir,2
+Spanish,Sinicahua Mixtec,2
+Spanish,Tagabawa,2
+Manchu,English,2
+Spanish,Tamil,2
+Spanish,Tanimuca-Retuarã,2
+Manchu,Nivkh,2
+Arabic,Mirandese,2
+Arabic,Moroccan Amazigh,2
+Arabic,Mozarabic,2
+Arabic,Neapolitan,2
+German,Vilamovian,2
+Gilaki,Persian,2
+Gilbertese,Nauruan,2
+Persian,Shor,2
+Persian,Siberian Tatar,2
+Gothic,Italian,2
+English,Maia,2
+Gothic,Latvian,2
+Persian,Talysh,2
+Persian,Tocharian B,2
+Arabic,Ngazidja Comorian,2
+Spanish,Tübatulabal,2
+Spanish,Ukrainian,2
+Spanish,Yámana,2
+Cebuano,Bikol Central,2
+Cebuano,Chavacano,2
+Cebuano,Hiligaynon,2
+Arabic,Lezgi,2
+Cebuano,Spanish,2
+Church Slavonic,Albanian,2
+Arabic,Lishana Deni,2
+Church Slavonic,English,2
+Finnish,Lule Sami,2
+Finnish,Norwegian,2
+Church Slavonic,Megleno-Romanian,2
+Sranan Tongo,Aukan,2
+Sranan Tongo,English,2
+Picard,French,2
+Sukuma,Hadza,2
+Sundanese,English,2
+Swahili,Italian,2
+Arabic,Kannada,2
+Mapudungun,English,2
+Arabic,Karachay-Balkar,2
+Arabic,Karakalpak,2
+French,Plautdietsch,1
+Yiddish,Chinese,1
+Adyghe,Karachay-Balkar,1
+Adyghe,Mingrelian,1
+Adyghe,Ossetian,1
+Adyghe,Ubykh,1
+Afar,Arabic,1
+Afrikaans,Catalan,1
+Afrikaans,Hebrew,1
+Afrikaans,Indonesian,1
+Afrikaans,Irish,1
+Afrikaans,Korean,1
+Abkhaz,Adyghe,1
+Abaza,Abkhaz,1
+ǁXegwi,Phuthi,1
+Acadian French,English,1
+ǁXegwi,Xhosa,1
+ǁXegwi,Zulu,1
+ǃXóõ,English,1
+Afrikaans,Czech,1
+Yoruba,Wolof,1
+Yucatec Maya,English,1
+Zaiwa,Chinese,1
+Abkhaz,English,1
+Japanese,Slovak,1
+Japanese,Swedish,1
+Japanese,Taivoan,1
+Japanese,Tamil,1
+Japanese,Taroko,1
+Japanese,Telugu,1
+Japanese,Woleaian,1
+Japanese,Yapese,1
+Japanese,Zulu,1
+Javanese,Arabic,1
+Javanese,Cebuano,1
+Javanese,Chinese,1
+Javanese,Finnish,1
+Javanese,Taliabu,1
+Javanese,Wolio,1
+Jeju,Korean,1
+Jingpho,Lashi,1
+Jingpho,Pela,1
+Kabardian,Abaza,1
+Kabuverdianu,Portuguese,1
+Kalenjin,English,1
+Kalmyk,Russian,1
+Kanakanabu,Chinese,1
+English,American Sign Language,1
+English,Aragonese,1
+English,Baluchi,1
+Kankanaey,Tagalog,1
+Kannada,Malayalam,1
+Kannada,Tulu,1
+Kanuri,Arabic,1
+Kapampangan,Abenlen Ayta,1
+Kapampangan,Chinese,1
+Kapampangan,English,1
+Kapampangan,Italian,1
+Kapampangan,Japanese,1
+Kapampangan,Korean,1
+Kapampangan,Pangasinan,1
+Kapampangan,Sambali,1
+English,Bislama,1
+English,Cayuga,1
+Japanese,Punjabi,1
+Japanese,Puyuma,1
+Japanese,Romanian,1
+Japanese,Russian,1
+Japanese,Saaroa,1
+Japanese,Sicilian,1
+Kaqchikel,Spanish,1
+Karakhanid,Persian,1
+Kashmiri,English,1
+Kazakh,Bashkir,1
+Kazakh,Kalmyk,1
+Kazakh,Korean,1
+Kazakh,Latvian,1
+Kazakh,Turkish,1
+Kazakh,Yiddish,1
+Ketangalan,Chinese,1
+Khitan,Manchu,1
+Khmer,Isan,1
+Khmer,Jarai,1
+Khmer,Lü,1
+Khoekhoe,Afrikaans,1
+Egyptian,Japanese,1
+Egyptian,Persian,1
+Emilian,Italian,1
+English,Akolet,1
+Khorezmian Turkic,Arabic,1
+Khotanese,Chinese,1
+Khowar,Phalura,1
+Khwe,English,1
+Kichwa,Spanish,1
+Kikuyu,Swahili,1
+Kimbundu,Sãotomense,1
+Kipchak,Bulgarian,1
+Kipchak,Polish,1
+Kipchak,Russian,1
+Kipchak,Turkish,1
+Kituba,French,1
+Komering,Sekayu Musi,1
+Kongo,French,1
+Kongo,Palenquero,1
+Kongo,Sãotomense,1
+Konkani,Hindi,1
+Konkani,Kannada,1
+Korean,Cebuano,1
+Korean,Hungarian,1
+Korean,Manchu,1
+Korean,Mongolian,1
+Korean,Persian,1
+Korean,Portuguese,1
+Korean,Turkish,1
+Korean,Vietnamese,1
+Koryak,Inupiaq,1
+Koyukon,Inupiaq,1
+Krio,Portuguese,1
+Kriol,English,1
+Kumyk,Avar,1
+Kumyk,Chechen,1
+Kumyk,Lezgi,1
+Kuria,English,1
+Kurnai,English,1
+Kurukh,Bhojpuri,1
+Kwanyama,Afrikaans,1
+Kwanyama,English,1
+Kyrgyz,Latvian,1
+Kyrgyz,Russian,1
+Kyrgyz,Turkish,1
+Ladin,Italian,1
+Ladino,Dutch,1
+Ladino,Hebrew,1
+Ladino,Romanian,1
+Ladino,Yiddish,1
+Lamma,Indonesian,1
+Lao,Saek,1
+Lao,Thai,1
+Latin,Afrikaans,1
+Dutch Low Saxon,English,1
+Dzongkha,Chinese,1
+Dzongkha,Thai,1
+East Central German,German,1
+Eastern Arrernte,English,1
+Eastern Mari,Chuvash,1
+Eastern Mari,Russian,1
+Edo,English,1
+Edo,Sranan Tongo,1
+English,Cree,1
+English,Crow,1
+Japanese,Icelandic,1
+Japanese,Inari Sami,1
+Japanese,Konkani,1
+Japanese,Nivkh,1
+English,Bende,1
+English,Biak,1
+Edo,Sãotomense,1
+Efik,English,1
+Efik,Spanish,1
+Efik,Sranan Tongo,1
+Egyptian,Dutch,1
+Latin,Azerbaijani,1
+Latin,Bavarian,1
+Latin,Cebuano,1
+Dutch,Telugu,1
+Dutch,Ternate,1
+Dutch,Thai,1
+Dutch,Tok Pisin,1
+Dutch,Vilamovian,1
+Dutch,Yola,1
+Latin,Chuukese,1
+Latin,Extremaduran,1
+Latin,Fala,1
+Dutch,Lindu,1
+Dutch,Lithuanian,1
+Dutch,Low German,1
+Dutch,Malagasy,1
+Dutch,Malayalam,1
+Dutch,Polish,1
+Dutch,Portuguese,1
+Dutch,Romagnol,1
+Latin,Gallo,1
+Dutch,Dutch Low Saxon,1
+English,Drehu,1
+English,East Futuna,1
+English,Emilian,1
+Japanese,Georgian,1
+Japanese,Hindi,1
+English,Chavacano,1
+Dutch,Hungarian,1
+Dutch,Icelandic,1
+Dutch,Irish,1
+Latin,Istriot,1
+Latin,Lepontic,1
+Latin,Limburgish,1
+Latin,Lombard,1
+Latin,Marshallese,1
+Italian,Vilamovian,1
+Japanese,Assyrian Neo-Aramaic,1
+Japanese,Azerbaijani,1
+Japanese,Basque,1
+Japanese,Bengali,1
+Japanese,Broome Pearling Lugger Pidgin,1
+English,Golin,1
+Latin,Navarro-Aragonese,1
+Latin,North Frisian,1
+Latin,Northern Sami,1
+Dutch,Alemannic German,1
+Dutch,Andio,1
+Dutch,Betawi,1
+Dutch,Bulgarian,1
+Dutch,Burmese,1
+Dutch,Dhivehi,1
+Latin,Old East Slavic,1
+Latin,Sabir,1
+Danish,Portuguese,1
+Danish,Spanish,1
+Dargwa,Abkhaz,1
+Dargwa,Kumyk,1
+Dazaga,Hausa,1
+Dharug,Kaurna,1
+English,Isubu,1
+English,Jemez,1
+Italian,Swahili,1
+Italian,Turkmen,1
+Italian,Uzbek,1
+Dhuwal,English,1
+Digor,Adyghe,1
+Digor,Georgian,1
+Digor,Kabardian,1
+Latin,Tamil,1
+Latin,Tok Pisin,1
+Latin,Tuareg,1
+Latin,Turkmen,1
+Latin,Uzbek,1
+Latin,Walloon,1
+Latin,Westrobothnian,1
+Latin,Yola,1
+Latvian,Arabic,1
+Latvian,English,1
+Latvian,Estonian,1
+Latvian,German,1
+Latvian,Latgalian,1
+Latvian,Russian,1
+Latvian,Yiddish,1
+Laz,Mingrelian,1
+Laz,Ubykh,1
+Ligurian,English,1
+Ligurian,Piedmontese,1
+Ligurian,Portuguese,1
+Limburgish,Dutch,1
+Lingala,English,1
+Lingala,French,1
+Lingala,Nzadi,1
+Czech,Spanish,1
+Dalmatian,Serbo-Croatian,1
+Dalmatian,Slovene,1
+Danish,Arabic,1
+Danish,Catalan,1
+Lithuanian,Polish,1
+Lithuanian,Russian,1
+Lithuanian,Swedish,1
+Lithuanian,Yiddish,1
+Livvi,Finnish,1
+Lombardic,Friulian,1
+Lombardic,Lombard,1
+Lombardic,Venetian,1
+English,Komi-Zyrian,1
+English,Konkani,1
+English,Kosraean,1
+English,Kriol,1
+Italian,Neapolitan,1
+Italian,Norman,1
+Italian,Northern Kurdish,1
+Italian,Persian,1
+Italian,Scottish Gaelic,1
+English,Hunsrik,1
+English,Iban,1
+Low German,Alemannic German,1
+Low German,Bulgarian,1
+Low German,Finnish,1
+Low German,French,1
+Low German,Hunsrik,1
+Low German,Italian,1
+Czech,Indonesian,1
+Czech,Italian,1
+Czech,Japanese,1
+Czech,Latin,1
+Czech,Lower Sorbian,1
+Czech,Macedonian,1
+Czech,Occitan,1
+Czech,Romanian,1
+Low German,Latin,1
+Low German,Limburgish,1
+Low German,Northern Sami,1
+Lower Chehalis,Upper Chehalis,1
+Ludian,Finnish,1
+Lushootseed,English,1
+Luwian,Greek,1
+Lydian,Persian,1
+Lü,Thai,1
+Macau Pidgin Portuguese,Chinese Pidgin English,1
+Macedonian,Aromanian,1
+Macedonian,English,1
+Macedonian,Megleno-Romanian,1
+Italian,Khmer,1
+Italian,Lower Sorbian,1
+Italian,Luxembourgish,1
+Italian,Malay,1
+English,Karelian,1
+English,Karok,1
+English,Klamath-Modoc,1
+English,Kokota,1
+English,Komi-Permyak,1
+Maguindanao,Chinese,1
+Maguindanao,Tagalog,1
+Makah,English,1
+Makasar,Dhuwal,1
+Makasar,English,1
+Makhuwa,Portuguese,1
+Makhuwa,Seychellois Creole,1
+Makonde,English,1
+Malagasy,Catalan,1
+Malagasy,Swahili,1
+Malay,Agutaynen,1
+Malay,Andio,1
+Malay,Balantak,1
+Malay,Bima,1
+Malay,Bonggi,1
+English,Lashi,1
+English,Latgalian,1
+English,Lombard,1
+English,Luo,1
+English,Lü,1
+Italian,Estonian,1
+Malay,Buhi'non Bikol,1
+Malay,Chamorro,1
+Malay,Cuyunon,1
+Malay,Dhivehi,1
+Malay,Dupaningan Agta,1
+Malay,Finnish,1
+Malay,Galician,1
+Malay,Georgian,1
+Malay,German,1
+Malay,Gorontalo,1
+Malay,Hebrew,1
+Malay,Icelandic,1
+Malay,Iriga Bicolano,1
+Malay,Irish,1
+Corsican,French,1
+Creek,Chickasaw,1
+Crimean Tatar,Old Ruthenian,1
+Crimean Tatar,Romanian,1
+Crimean Tatar,Russian,1
+Cuyunon,Cebuano,1
+Czech,Afrikaans,1
+Czech,Catalan,1
+Czech,Chinese,1
+Czech,Finnish,1
+Malay,Kambera,1
+Malay,Karao,1
+Malay,Kimaragang,1
+Malay,Komodo,1
+Malay,Kriol,1
+Malay,Lao,1
+Malay,Latin,1
+Malay,Ledo Kaili,1
+Malay,Libon Bikol,1
+Malay,Lindu,1
+Malay,Lubuagan Kalinga,1
+Malay,Manggarai,1
+Malay,Mapun,1
+Malay,Matigsalug Manobo,1
+Malay,Mon,1
+Malay,Mongondow,1
+Malay,Northern Catanduanes Bicolano,1
+Malay,Pangutaran Sama,1
+Malay,Rejang,1
+Malay,Rungus,1
+Malay,Sasak,1
+Malay,Sika,1
+Malay,Southern Catanduanes Bicolano,1
+Church Slavonic,Rusyn,1
+Church Slavonic,Skolt Sami,1
+Church Slavonic,Slovene,1
+Chuvash,Russian,1
+Cia-Cia,Finnish,1
+English,Masbatenyo,1
+English,Mauritian Creole,1
+English,Mingrelian,1
+Italian,Basque,1
+Italian,Burmese,1
+English,Lak,1
+Coastal Kadazan,Malay,1
+Common Turkic,Russian,1
+Malay,Swahili,1
+Malay,Tboli,1
+Malay,West Coast Bajau,1
+Malay,West Makian,1
+Malay,Wolio,1
+Malayalam,Arabic,1
+Malayalam,Telugu,1
+Manchu,Aynu,1
+Manchu,Jeju,1
+Manchu,Mongolian,1
+English,Nengone,1
+English,Nez Perce,1
+English,Ngiyambaa,1
+English,Nhanda,1
+English,Nigerian Pidgin,1
+Irish,Abkhaz,1
+Irish,Breton,1
+Irish,Faroese,1
+Irish,Galician,1
+Istriot,Dalmatian,1
+Manchu,Spanish,1
+Manchu,Tibetan,1
+Mandingo,English,1
+Mandinka,English,1
+Mandinka,French,1
+Mandinka,Fula,1
+Mandinka,Spanish,1
+Manipuri,Gujarati,1
+Mansi,English,1
+Mansi,Finnish,1
+Chipewyan,English,1
+Choctaw,Louisiana Creole French,1
+Church Slavonic,Bulgarian,1
+Church Slavonic,Hungarian,1
+Church Slavonic,Livvi,1
+Church Slavonic,Ossetian,1
+Maori,Afrikaans,1
+Maori,Czech,1
+Maori,Finnish,1
+Maori,French,1
+Maori,Rarotongan,1
+Maori,Spanish,1
+Maranao,Tagalog,1
+Marathi,Arabic,1
+Marathi,Deccani,1
+Marathi,Portuguese,1
+Italian,Sidamo,1
+Marathi,Telugu,1
+Marma,Burmese,1
+Marshallese,German,1
+Mazanderani,Zazaki,1
+Mende,Jamaican Creole,1
+Meroitic,Egyptian,1
+Meroitic,Greek,1
+Mexican Spanish,Tagalog,1
+Meänkieli,Finnish,1
+Meänkieli,Swedish,1
+Mi'kmaq,French,1
+Mi'kmaq,Malecite-Passamaquoddy,1
+Michif,Chinook Jargon,1
+Minangkabau,English,1
+Minangkabau,Nias,1
+Mingrelian,Adyghe,1
+Mingrelian,Kabardian,1
+Mingrelian,Laz,1
+Mobilian,Alabama,1
+Ingrian,Votic,1
+Inuktitut,Catalan,1
+Inuktitut,Hungarian,1
+Inuktitut,Japanese,1
+Iraqw,Mbugu,1
+English,Mmen,1
+English,Moore,1
+English,Nafaanra,1
+Mohawk,French,1
+Moksha,Finnish,1
+Mon,Javanese,1
+Mon,Lao,1
+Mon,S'gaw Karen,1
+Chinese,Tsou,1
+Chinese,Written Oirat,1
+Chinese,Yogad,1
+Chinook,English,1
+Chinook Jargon,French,1
+Chinook Jargon,Klamath-Modoc,1
+Chinook Jargon,Saanich,1
+Mongolian,Daur,1
+Mongolian,Dzongkha,1
+Mongolian,Italian,1
+Mongolian,Kalmyk,1
+Mongolian,Karaim,1
+Mongolian,Kyrgyz,1
+Mongolian,Latvian,1
+Mongolian,Northern Altai,1
+Mongolian,Okinawan,1
+Mongolian,Pashto,1
+Mongolian,Shor,1
+Mongolian,Southern Altai,1
+Montagnais,French,1
+Moore,Farefare,1
+Mozarabic,Galician,1
+Munsee,Dutch,1
+Muong,English,1
+Mvuba,English,1
+Nahuatl,Galician,1
+Nahuatl,Highland Totonac,1
+Nahuatl,Hopi,1
+Nahuatl,Kaqchikel,1
+Nahuatl,Latin,1
+Nahuatl,Teposcolula Mixtec,1
+Nahuatl,Western Juxtlahuaca Mixtec,1
+Nahuatl,Yaqui,1
+Nahuatl,Zoogocho Zapotec,1
+Nanai,Chinese,1
+Ndau,Portuguese,1
+Neapolitan,French,1
+Neapolitan,Greek,1
+Neapolitan,Latin,1
+Neapolitan,Spanish,1
+Nepali,Assyrian Neo-Aramaic,1
+Nepali,Chinese,1
+Nepali,Dumi,1
+Nepali,Eastern Tamang,1
+Nepali,Kusunda,1
+Nepali,Santali,1
+Nepali,Sheshi Kham,1
+Indonesian,Kambera,1
+Indonesian,Ledo Kaili,1
+Indonesian,Makasar,1
+Indonesian,Minangkabau,1
+Indonesian,Okinawan,1
+Indonesian,Tagalog,1
+Indonesian,Thai,1
+Indonesian,Uab Meto,1
+Indonesian,Yoruba,1
+Indonesian Bajau,Indonesian,1
+Ingrian,Finnish,1
+Nepali,Thai,1
+Nepali,Tibetan,1
+Nepali,Yakkha,1
+Ngandi,Dhuwal,1
+Ngarigu,English,1
+Ngarrindjeri,English,1
+Ngoni,Chichewa,1
+Nhanda,English,1
+Chinese,Sambali,1
+Chinese,Sanskrit,1
+Chinese,Shan,1
+Chinese,Southern Amami-Oshima,1
+Chinese,Sundanese,1
+Chinese,Tajik,1
+Chinese,Timugon Murut,1
+Chinese,Tsat,1
+Nigerian Pidgin,English,1
+Nogai,Kalmyk,1
+Nootka,English,1
+Norn,English,1
+Northern Hindko,Hindi,1
+Northern Kurdish,Arabic,1
+Northern Kurdish,Central Kurdish,1
+Northern Kurdish,Chinese,1
+Northern Kurdish,Domari,1
+Northern Paiute,English,1
+Northern Sami,Westrobothnian,1
+Northern Tujia,Chinese,1
+Norwegian,Catalan,1
+Norwegian,Czech,1
+Ilocano,Tagalog,1
+Indo-Portuguese,English,1
+Indonesian,Andio,1
+Indonesian,Angkola Batak,1
+Indonesian,Ansus,1
+Indonesian,Balinese,1
+Indonesian,Banggai,1
+Indonesian,French,1
+Indonesian,Italian,1
+Norwegian,German,1
+Norwegian,Portuguese,1
+Norwegian,Romanian,1
+Norwegian,Scots,1
+Nupe,English,1
+Nupe,Igala,1
+O'odham,Spanish,1
+Occitan,Franco-Provençal,1
+Occitan,Latin,1
+Occitan,Norman,1
+Chinese,Northern Bai,1
+Chinese,Northern Khmer,1
+Chinese,Pashto,1
+Chinese,Persian,1
+Chinese,Russian,1
+Chinese,Saaroa,1
+Occitan,Sicilian,1
+Occitan,Venetian,1
+Ojibwe,Serbo-Croatian,1
+Old East Slavic,Ingrian,1
+Old East Slavic,Karelian,1
+Old East Slavic,Ludian,1
+Old East Slavic,Ossetian,1
+Old East Slavic,Polish,1
+Old East Slavic,Ukrainian,1
+Old East Slavic,Veps,1
+Old East Slavic,Votic,1
+Old Median,Persian,1
+Old Norse,Latin,1
+Icelandic,Korean,1
+Icelandic,Norwegian,1
+Igbo,Denya,1
+Igbo,Spanish,1
+Igbo,Sranan Tongo,1
+Illyrian,Greek,1
+Illyrian,Romagnol,1
+Ilocano,Dupaningan Agta,1
+Ilocano,Hawaiian Creole,1
+Ilocano,Ibanag,1
+Old Norse,Lule Sami,1
+Old Norse,Russian,1
+Chinese,Kunigami,1
+Chinese,Lisu,1
+Chinese,Macanese,1
+Chinese,Mangghuer,1
+Chinese,Manipuri,1
+Chinese,Mansaka,1
+Chinese,Masbatenyo,1
+Chinese,Nanai,1
+Chinese,Naxi,1
+Chinese,Northern Amami-Oshima,1
+Old Prussian,Latvian,1
+Old Prussian,Low German,1
+Old Tupi,Galibi Carib,1
+Old Tupi,Icelandic,1
+Old Tupi,Latvian,1
+Old Turkic,Bactrian,1
+Old Turkic,Chinese,1
+Old Turkic,Mongolian,1
+Old Turkic,Tofa,1
+Old Turkic,Turkish,1
+Old Uyghur,Mongolian,1
+Oromo,Amharic,1
+Oromo,Sidamo,1
+Ossetian,Chechen,1
+Ossetian,Ingush,1
+Ossetian,Kabardian,1
+Ossetian,Svan,1
+Pa'o Karen,Burmese,1
+Paiwan,Chinese,1
+Palauan,Yapese,1
+Pali,Dutch,1
+Pali,English,1
+Pali,French,1
+Pali,Greek,1
+Pali,Gujarati,1
+Pali,Hindi,1
+Pali,Malay,1
+Chinese,Hungarian,1
+Chinese,Iban,1
+Chinese,Kazakh,1
+Chinese,Khitan,1
+Chinese,Kikai,1
+Chinese,Kimaragang,1
+Pali,Nyah Kur,1
+Pali,Sinhalese,1
+Pali,Spanish,1
+Papora,Chinese,1
+Parthian,Arabic,1
+Hungarian,Polish,1
+Hungarian,Swedish,1
+Hunsrik,Portuguese,1
+Hurrian,Akkadian,1
+Hurrian,Egyptian,1
+Iban,Malay,1
+Icelandic,Faroese,1
+Icelandic,French,1
+Parthian,Georgian,1
+Parthian,Sogdian,1
+Pashto,Arabic,1
+Pashto,Latvian,1
+Pashto,Serbo-Croatian,1
+Pashto,Spanish,1
+Penobscot,English,1
+Persian,Amharic,1
+Persian,Angika,1
+Persian,Aynu,1
+Persian,Bakhtiari,1
+Persian,Bundeli,1
+Chinese,Buryat,1
+Chinese,Chavacano,1
+Chinese,Czech,1
+Chinese,Dzongkha,1
+Chinese,Finnish,1
+Chinese,Hani,1
+Chinese,Hebrew,1
+English,Ottawa,1
+Hungarian,Faroese,1
+Hungarian,Frisian,1
+Hungarian,Georgian,1
+Hungarian,Icelandic,1
+Hungarian,Italian,1
+Hungarian,Latvian,1
+Persian,Czech,1
+Persian,Dogri,1
+Persian,Domari,1
+Persian,Dongxiang,1
+Persian,Dzongkha,1
+Persian,Elamite,1
+Chichewa,English,1
+Chichewa,Japanese,1
+Chichewa,Korean,1
+Chinese,Aramaic,1
+Chinese,Asi,1
+Chinese,Baha,1
+Chinese,Bouyei,1
+Chinese,Brooke's Point Palawano,1
+Persian,Finnish,1
+Persian,Garhwali,1
+Persian,Konkani,1
+Persian,Kurukh,1
+Persian,Latin,1
+Persian,Latvian,1
+Persian,Lycian,1
+Persian,Madurese,1
+Persian,Mazanderani,1
+Persian,Mogholi,1
+Hittite,English,1
+Hittite,Greek,1
+Hopi,English,1
+Hungarian,Bulgarian,1
+Hungarian,Catalan,1
+Hungarian,Dutch,1
+Hungarian,Emilian,1
+English,Nyunga,1
+English,Nyâlayu,1
+Persian,Nepali,1
+Persian,Occitan,1
+Persian,Old Norse,1
+Central Bontoc,Tagalog,1
+Central Franconian,French,1
+Central Kurdish,Domari,1
+Central Sama,Chinese,1
+Chagatai,Chinese,1
+Chagatai,Russian,1
+Chamorro,Carolinian,1
+Chechen,Khvarshi,1
+Persian,Rajbanshi,1
+Persian,Rohingya,1
+Persian,Romani,1
+Persian,Sanskrit,1
+Persian,Santali,1
+Persian,Saraiki,1
+Persian,Sardinian,1
+Persian,Somali,1
+Persian,Tagalog,1
+Catalan,Sicilian,1
+Catalan,Thai,1
+Catawba,English,1
+Catuquinaru,English,1
+Cebuano,Japanese,1
+Cebuano,Waray-Waray,1
+Cebuano,Western Bukidnon Manobo,1
+Persian,Ukrainian,1
+Phoenician,Arabic,1
+Picard,Dutch,1
+Pictish,English,1
+Pidgin Delaware,English,1
+Piedmontese,Alemannic German,1
+Piedmontese,French,1
+English,Rapa Nui,1
+English,Rawang,1
+Hindi,Mundari,1
+Hindi,Oriya,1
+Hindi,Pashto,1
+Hindi,Rakhine,1
+Hindi,Réunion Creole French,1
+Hindi,Sindhi,1
+Hindi,Tibetan,1
+Pitjantjatjara,English,1
+Pitjantjatjara,Hebrew,1
+Plautdietsch,English,1
+Pohnpeian,English,1
+Pohnpeian,Marshallese,1
+Polabian,German,1
+Polish,Danish,1
+Polish,Japanese,1
+Polish,Latgalian,1
+Polish,Latin,1
+Polish,Latvian,1
+Polish,Norwegian,1
+Polish,Old Ruthenian,1
+Canadian French,Spanish,1
+Caribbean Hindustani,Sranan Tongo,1
+Catalan,Arabic,1
+Catalan,Chinese,1
+Catalan,Latin,1
+Polish,Serbo-Croatian,1
+Polish,Slovak,1
+Polish,Spanish,1
+Portuguese,Aramaic,1
+Portuguese,Asturian,1
+Portuguese,Bodo (India),1
+Portuguese,Dhivehi,1
+Portuguese,Guaraní,1
+Burmese,Western Kayah,1
+Burmese,Western Pwo,1
+Caddo,English,1
+Caló,Portuguese,1
+Hindi,Jarawa,1
+Hindi,Kazakh,1
+Hindi,Khmer,1
+Hindi,Khumi Chin,1
+Hindi,Macedonian,1
+English,Phalura,1
+English,Pijin,1
+English,Pitcairn-Norfolk,1
+English,Pnar,1
+English,Punjabi,1
+English,Rajasthani,1
+Canadian French,Chipewyan,1
+Canadian French,Italian,1
+Canadian French,Japanese,1
+Portuguese,Hawaiian,1
+Portuguese,Icelandic,1
+Portuguese,Jeju,1
+Portuguese,Kavalan,1
+Portuguese,Kinikinao,1
+Portuguese,Kongo,1
+Portuguese,Kyrgyz,1
+Portuguese,Latin,1
+Portuguese,Lower Sorbian,1
+Portuguese,Macanese,1
+Portuguese,Mirandese,1
+Portuguese,Okinawan,1
+Portuguese,Phuthi,1
+Portuguese,Principense,1
+English,Saterland Frisian,1
+English,Semai,1
+Hindi,Baluchi,1
+Hindi,Bhojpuri,1
+Hindi,Catalan,1
+Hindi,Cebuano,1
+Hindi,Dutch,1
+Hindi,Fiji Hindi,1
+Hindi,German,1
+Hindi,Gujarati,1
+Portuguese,Rakhine,1
+Portuguese,Saramaccan,1
+Portuguese,Sardinian,1
+Portuguese,Serbo-Croatian,1
+Portuguese,Somali,1
+Bulgarian,Ukrainian,1
+Bulu (Cameroon),English,1
+Bunun,Thao,1
+Bunun,Tsou,1
+Burmese,Pali,1
+Burmese,Pela,1
+Burmese,Portuguese,1
+Portuguese,Sylheti,1
+Portuguese,Tumbuka,1
+Portuguese,Turkish,1
+Portuguese,Ukrainian,1
+Portuguese,Venetian,1
+Portuguese,Wolof,1
+Portuguese,Yiddish,1
+Hebrew,Yami,1
+Hebrew,Yevanic,1
+Herero,Afrikaans,1
+Herero,English,1
+English,Romagnol,1
+English,Romansch,1
+English,Rotokas,1
+English,Saanich,1
+English,Samo,1
+English,Sanskrit,1
+English,Santali,1
+Portuguese,Yoruba,1
+Prakrit,Bengali,1
+Prakrit,Persian,1
+Betawi,Malay,1
+Awutu,Sranan Tongo,1
+Romanian,Armenian,1
+Punjabi,Pashto,1
+Azerbaijani,Abkhaz,1
+Sanskrit,Prakrit,1
+Sanskrit,Rajbanshi,1
+Bikol Central,Masbatenyo,1
+Prakrit,Telugu,1
+Sanskrit,Sheshi Kham,1
+Sanskrit,Slovak,1
+Sanskrit,Swedish,1
+Sanskrit,Tagakaulu Kalagan,1
+Bikol Central,Tagalog,1
+Sanskrit,Ukrainian,1
+Bislama,Aneityum,1
+Bislama,Araki,1
+Romanian,Balkan Romani,1
+Assamese,Dimasa,1
+Assamese,French,1
+Assamese,Karbi,1
+Assamese,Mising,1
+Boloki,Lingala,1
+Braj,Persian,1
+Romanian,Chinese,1
+Sanskrit,Waray-Waray,1
+Sanskrit,Yakan,1
+Sanskrit,Yami,1
+Brazilian Portuguese,Polish,1
+Sardinian,English,1
+Sasak,Indonesian,1
+Breton,Cornish,1
+Scots,Jamaican Creole,1
+Scots,Manx,1
+Scots,Welsh,1
+Scottish Gaelic,Japanese,1
+Scottish Gaelic,Yola,1
+Russian,Central Kurdish,1
+Russian,Erzya,1
+Serbo-Croatian,Chinese,1
+Romanian,Gagauz,1
+Hebrew,Estonian,1
+Serbo-Croatian,Finnish,1
+Serbo-Croatian,French,1
+Serbo-Croatian,German,1
+Serbo-Croatian,Istriot,1
+Serbo-Croatian,Istro-Romanian,1
+Hebrew,Ge'ez,1
+Serbo-Croatian,Korean,1
+Hebrew,Hawaiian,1
+Serbo-Croatian,Latin,1
+Punjabi,Urdu,1
+Serbo-Croatian,Lithuanian,1
+Serbo-Croatian,Norwegian,1
+Serbo-Croatian,Swedish,1
+Serbo-Croatian,Vlax Romani,1
+Seroa,Southern Ndebele,1
+Seroa,Swazi,1
+Romanian,Istro-Romanian,1
+Seroa,Zulu,1
+Punic,Central Atlas Tamazight,1
+Shan,Eastern Pwo,1
+Shan,Jingpho,1
+Shan,Thai,1
+Shina,Urdu,1
+Shoshone,English,1
+Shuar,English,1
+Shuar,Spanish,1
+Shuswap,Lillooet,1
+Sicilian,Arabic,1
+Hebrew,Lü,1
+Armenian,Russian,1
+Armenian,Rutul,1
+Armenian,Spanish,1
+Hebrew,Malayalam,1
+Armenian,Tsakhur,1
+Russian,Evenki,1
+Aromanian,Czech,1
+Aromanian,Gagauz,1
+Aromanian,Macedonian,1
+Russian,Hindi,1
+Sicilian,Catalan,1
+Sicilian,English,1
+Sicilian,Italiot Greek,1
+Sicilian,Spanish,1
+Sicilian,Turkish,1
+Sidamo,Amharic,1
+Silesian,Vilamovian,1
+Simeulue,Indonesian,1
+Sindhi,Lasi,1
+Sindhi Bhil,Uyghur,1
+Puyuma,Chinese,1
+Sinhalese,Chinese,1
+Sinhalese,Portuguese,1
+Sinhalese,Tamil,1
+Greenlandic,Hungarian,1
+Greenlandic,Slovak,1
+Greenlandic,Swedish,1
+Guanche,Spanish,1
+Guaraní,Portuguese,1
+Guianese Creole,French,1
+Guinea-Bissau Creole,Portuguese,1
+Gujarati,Arabic,1
+Gujarati,Burmese,1
+Gujarati,Dhivehi,1
+Russian,Icelandic,1
+Gujarati,Persian,1
+Gujarati,Portuguese,1
+Romanian,Latvian,1
+Gujarati,Thai,1
+Sinhalese,Thai,1
+Sinte Romani,French,1
+Slovak,Carpathian Romani,1
+Bengali,Khumi Chin,1
+Slovak,German,1
+Slovak,Japanese,1
+Bengali,Kokborok,1
+Slovak,Latvian,1
+Slovak,Yiddish,1
+Slovene,Bavarian,1
+Slovene,Bulgarian,1
+Slovene,Czech,1
+Bengali,Lao,1
+Slovene,Korean,1
+Slovene,Latvian,1
+Sogdian,Mongolian,1
+Sogdian,Zazaki,1
+Solon,Daur,1
+Somali,Chinese,1
+Sotho,Afrikaans,1
+Sotho,Zulu,1
+Southern Kurdish,Persian,1
+Southern Ohlone,Spanish,1
+Southern Sami,Swedish,1
+Spanish,Alabama,1
+Spanish,Albanian,1
+Bengali,Latvian,1
+Spanish,Armenian,1
+Spanish,Aromanian,1
+Bengali,Mizo,1
+Bengali,Persian,1
+Armenian,Budukh,1
+Armenian,Chagatai,1
+Bengali,Portuguese,1
+Armenian,Crimean Tatar,1
+Bengali,Punjabi,1
+Armenian,Judeo-Tat,1
+Rade,Vietnamese,1
+Armenian,Kryts,1
+Bengali,Sylheti,1
+Spanish,Bolinao,1
+Spanish,Brooke's Point Palawano,1
+Spanish,Bulgarian,1
+Bengali,Telugu,1
+Spanish,Carolinian,1
+Spanish,Central Tagbanwa,1
+Besemah,Indonesian,1
+Romanian,Polish,1
+Spanish,Chipaya,1
+Russian,Kabardian,1
+Greek,Tajik,1
+Greek,Telugu,1
+Greek,Thai,1
+Greek,Tigrinya,1
+Greek,Turoyo,1
+Greek,Urdu,1
+Greek,Uzbek,1
+Greek,Venetian,1
+Greek,Welsh,1
+Greek,Xhosa,1
+Greek,Yevanic,1
+Greek,Yiddish,1
+Romanian,Russian,1
+Greek,Zulu,1
+Spanish,Chol,1
+Spanish,Chuukese,1
+Spanish,Coatlán Mixe,1
+Russian,Ket,1
+Aramaic,Samaritan Hebrew,1
+Aramaic,Sogdian,1
+Aramaic,Southern Kurdish,1
+Aramaic,Western Neo-Aramaic,1
+Raga,Bislama,1
+Arhuaco,Spanish,1
+Russian,Latgalian,1
+English,Tsimshian,1
+English,Tswana,1
+English,Udmurt,1
+English,Urak Lawoi',1
+Greek,Rarotongan,1
+Russian,Laz,1
+Russian,Ludian,1
+Armenian,Adyghe,1
+Hebrew,Afrikaans,1
+Spanish,Crimean Tatar,1
+Hebrew,Amharic,1
+Spanish,Estonian,1
+Spanish,Fala,1
+Hebrew,Bulgarian,1
+Hebrew,Church Slavonic,1
+Aramaic,Chaldean Neo-Aramaic,1
+Hebrew,Czech,1
+English,Seychellois Creole,1
+Aramaic,Mandaic,1
+Aramaic,Minaean,1
+Aramaic,Northern Kurdish,1
+Spanish,Friulian,1
+Spanish,Guaraní,1
+Spanish,Guinea-Bissau Creole,1
+Romanian,Spanish,1
+Breton,Norman,1
+Arabic,Venetian,1
+Arabic,Vietnamese,1
+English,White Hmong,1
+English,Silesian,1
+Raga,English,1
+English,Yagaria,1
+English,Yakima,1
+Greek,Luxembourgish,1
+Greek,Malagasy,1
+Russian,Marathi,1
+Russian,Mariupol Greek,1
+Greek,Northern Kurdish,1
+Greek,Occitan,1
+Greek,Old East Slavic,1
+Aramaic,Akkadian,1
+Russian,Nanai,1
+Spanish,Inabaknon,1
+Spanish,Jamaican Creole,1
+Spanish,Jaqaru,1
+Belarusian,Ukrainian,1
+Arabic,Tausug,1
+Belizean Creole,English,1
+Arabic,Ternate,1
+Arabic,Tibetan,1
+Arabic,Tok Pisin,1
+Arabic,Tuareg,1
+Spanish,K'iche',1
+Spanish,Kabuverdianu,1
+Spanish,Kagayanen,1
+Spanish,Kavalan,1
+Spanish,Khmer,1
+Spanish,Lake Miwok,1
+Spanish,Lithuanian,1
+Spanish,Lower Sorbian,1
+Bemba,English,1
+Bemba,Swahili,1
+Greek,Javanese,1
+Bengali,Burmese,1
+English,Vilamovian,1
+English,Waray-Waray,1
+English,West Flemish,1
+Bengali,Chakma,1
+English,Western Mari,1
+Spanish,Lubuagan Kalinga,1
+Spanish,Macedonian,1
+Arabic,Seychellois Creole,1
+Arabic,Shan,1
+Arabic,Shor,1
+Arabic,Slovak,1
+Arabic,Sundanese,1
+Arabic,Sylheti,1
+Finnish,Catalan,1
+Finnish,Chinese,1
+Finnish,Czech,1
+Finnish,Dutch,1
+Greek,Danish,1
+Bengali,Gujarati,1
+Greek,Faroese,1
+Russian,Northern Altai,1
+English,Yaqui,1
+Russian,Northern Kurdish,1
+English,Zaghawa,1
+Erzya,Finnish,1
+Arabic,Tabasaran,1
+Spanish,Nivaclé,1
+Spanish,Norman,1
+Bube,English,1
+Rajasthani,Hindi,1
+Arabic,Old East Slavic,1
+Russian,Romagnol,1
+Basque,Portuguese,1
+Arabic,Romanian,1
+Arabic,Saho,1
+Bats,Georgian,1
+Bavarian,Czech,1
+Spanish,Persian,1
+Spanish,Rakhine,1
+Spanish,Rapa Nui,1
+Spanish,Ratagnon,1
+Spanish,Romansch,1
+Spanish,Romblomanon,1
+Spanish,Sakizaya,1
+Bulgarian,Armenian,1
+Greek,Azerbaijani,1
+Estonian,Võro,1
+Etruscan,Umbrian,1
+Evenki,Russian,1
+Fanagalo,English,1
+Faroese,Danish,1
+Faroese,Rusyn,1
+Bavarian,Slovak,1
+Fijian,English,1
+Fijian,Fiji Hindi,1
+Spanish,Samoan,1
+Bulgarian,Aromanian,1
+Belarusian,Chinese,1
+Spanish,Southern Ohlone,1
+Spanish,Surigaonon,1
+Spanish,Swahili,1
+Bulgarian,Azerbaijani,1
+Belarusian,Hebrew,1
+Belarusian,Japanese,1
+Spanish,Tarifit,1
+Spanish,Tepecano,1
+Arabic,Maltese,1
+Belarusian,Latvian,1
+Arabic,Mon,1
+Arabic,Mongolian,1
+Russian,Tundra Nenets,1
+Bulgarian,Macedonian,1
+Russian,Vietnamese,1
+Arabic,Newar,1
+German,Venetian,1
+Hebrew,Moabite,1
+Russian,Yazghulami,1
+Gilbertese,English,1
+Russian,Zazaki,1
+Gola,Dama (Sierra Leone),1
+Gothic,Asturian,1
+Gothic,English,1
+Gothic,French,1
+Gothic,German,1
+Rusyn,Romanian,1
+Rwanda-Rundi,English,1
+Gothic,Portuguese,1
+Saaroa,Chinese,1
+Arabic,Northern Saharan Berber,1
+Spanish,Teribe,1
+Spanish,Totontepec Mixe,1
+Sabaean,Ge'ez,1
+Rapa Nui,Spanish,1
+Spanish,Uspanteco,1
+Spanish,Vilamovian,1
+Spanish,Walloon,1
+Spanish,Western Apache,1
+Spanish,Wintu,1
+Spanish,Woleaian,1
+Spanish,Yami,1
+Spanish,Yola,1
+Sahidic Coptic,Arabic,1
+Arabic,Laki,1
+Saisiyat,Chinese,1
+Arabic,Ligurian,1
+Sakizaya,Chinese,1
+Arabic,Lithuanian,1
+Finnish,Komi-Zyrian,1
+Finnish,Korean,1
+Finnish,Livvi,1
+Samoan,Portuguese,1
+Samoan,Rotuman,1
+Finnish,Serbo-Croatian,1
+German,Sranan Tongo,1
+German,Tamil,1
+German,Telugu,1
+German,Turkmen,1
+Arabic,Macedonian,1
+Arabic,Maithili,1
+Samoan,Samoan Plantation Pidgin,1
+Sanggau,Malay,1
+Suevic,Galician,1
+Suevic,Portuguese,1
+Hausa,Izon,1
+Sumerian,Assyrian Neo-Aramaic,1
+Sumerian,Ugaritic,1
+Sundanese,Dutch,1
+Hebrew,Phoenician,1
+Surigaonon,Tandaganon,1
+Svan,Mingrelian,1
+Swahili,Bondei,1
+Swahili,Catalan,1
+Swahili,Chinese,1
+Swahili,Dutch,1
+Swahili,Finnish,1
+Hausa,Longuda,1
+Swahili,Luhya,1
+Hausa,Moore,1
+Hausa,Peere,1
+Hausa,Perema,1
+Arabic,Karo Batak,1
+Arabic,Kasem,1
+Arabic,Kholosi,1
+Swahili,Maore Comorian,1
+Swahili,Meru,1
+Swahili,Mwani,1
+Hausa,Southeast Ijo,1
+Swahili,Nubi,1
+Hausa,Tarok,1
+Swahili,Spanish,1
+Swahili,Zimba,1
+Swahili,Zulu,1
+Swedish,Breton,1
+Swedish,Chinese,1
+Swedish,Czech,1
+Frankish,Asturian,1
+German,Occitan,1
+German,Pashto,1
+German,Pennsylvania German,1
+German,Piedmontese,1
+German,Rusyn,1
+Hausa,Wandala,1
+Finnish,Greek,1
+Finnish,Icelandic,1
+Hausa,Zarma,1
+Finnish,Komi-Permyak,1
+Hawaiian,French,1
+Swedish,Faroese,1
+Swedish,Hungarian,1
+Swedish,Inari Sami,1
+Swedish,Italian,1
+Hawaiian,Italian,1
+Hawaiian,Swedish,1
+Swedish,Latvian,1
+Swedish,Livvi,1
+Swedish,Meänkieli,1
+Swedish,Polish,1
+Swedish,Spanish,1
+Swedish,Ukrainian,1
+Swedish,Ume Sami,1
+Swedish,Votic,1
+Swedish,Westrobothnian,1
+Switzerland French,English,1
+Sãotomense,Tetum,1
+Tachawit,Arabic,1
+Arabic,Dagbani,1
+Arabic,Dongxiang,1
+Arabic,Dzongkha,1
+Hawaiian,Tagalog,1
+Rhine Franconian,German,1
+Arabic,Fiji Hindi,1
+Tagalog,Aklanon,1
+Tagalog,Ambala Ayta,1
+Tagalog,Arta,1
+Tagalog,Burmese,1
+Tagalog,Cuyunon,1
+Tagalog,Dupaningan Agta,1
+Tagalog,Galician,1
+German,Marshallese,1
+Sanskrit,Aklanon,1
+German,Nauruan,1
+German,Norman,1
+Finnish,Spanish,1
+Finnish,Udmurt,1
+Finnish,Votic,1
+Fon,French,1
+Fon,Portuguese,1
+Fon,Spanish,1
+Sanskrit,Amahai,1
+Fore,English,1
+Fox,English,1
+Franco-Provençal,English,1
+Bambara,Arabic,1
+Tagalog,Irish,1
+Tagalog,Malay,1
+Bambara,French,1
+Tagalog,Portuguese,1
+Tagalog,Ratagnon,1
+Tagalog,Tagakaulu Kalagan,1
+Tagalog,Waray-Waray,1
+Tagalog,Yogad,1
+Tahitian,French,1
+Tahitian,Hawaiian,1
+Tai Dam,Vietnamese,1
+Bandjalang,English,1
+Hebrew,Rarotongan,1
+Tajik,Kyrgyz,1
+Tajik,Latvian,1
+Tamasheq,Hausa,1
+Tamil,Acehnese,1
+Tamil,Afrikaans,1
+Tamil,Arabic,1
+Tamil,Assamese,1
+Tamil,Bau Bidayuh,1
+Baoule,Sranan Tongo,1
+Bargam,Takia,1
+Tamil,Czech,1
+Tamil,Dhivehi,1
+Tamil,Dutch,1
+Frankish,Ligurian,1
+Basay,Chinese,1
+French,Abenaki,1
+Punic,Latin,1
+German,Istro-Romanian,1
+German,Manx,1
+Tamil,Japanese,1
+Tamil,Javanese,1
+Tamil,Khmer,1
+Tamil,Lao,1
+Tamil,Malayalam,1
+Tamil,Marathi,1
+Tamil,Masbatenyo,1
+Tamil,Pangasinan,1
+Basque,Chinese,1
+Tamil,Sanskrit,1
+Tamil,Sinhalese,1
+Tamil,Spanish,1
+Tamil,Sundanese,1
+Basque,Japanese,1
+Tamil,Waray-Waray,1
+Tamil,Yakan,1
+Tarantino,Italian,1
+Tarifit,Arabic,1
+Basque,Occitan,1
+Tashelhit,English,1
+Sanskrit,Asturian,1
+Tashelhit,Latvian,1
+Tat,Kryts,1
+Tat,Udi,1
+Tatar,Armenian,1
+Tatar,Belarusian,1
+Sanskrit,Bihari,1
+Hebrew,Shan,1
+Tatar,Finnish,1
+Tatar,Kyrgyz,1
+Tatar,Romanian,1
+Sanskrit,Bishnupriya Manipuri,1
+Tausug,Pangutaran Sama,1
+Tayert,Hausa,1
+Taíno,Catalan,1
+Taíno,English,1
+Taíno,French,1
+Sanskrit,Chavacano,1
+Hebrew,Tamil,1
+Telugu,Asturian,1
+Telugu,Burmese,1
+Telugu,Catalan,1
+Telugu,Finnish,1
+Telugu,French,1
+Sanskrit,Dzongkha,1
+Telugu,Lithuanian,1
+Sanskrit,Eastern Katu,1
+Telugu,Oriya,1
+Telugu,Portuguese,1
+Telugu,Spanish,1
+Sanskrit,Fiji Hindi,1
+Arabic,Belarusian,1
+English,Teribe,1
+Arabic,Bikol Central,1
+Arabic,Brahui,1
+Hebrew,Thai,1
+Haida,Tlingit,1
+Arabic,Bura,1
+Haitian Creole,Spanish,1
+Arabic,Cebuano,1
+Telugu,Swedish,1
+Telugu,Urdu,1
+Ternate,Malay,1
+Ternate,Sahu,1
+Ternate,Tabaru,1
+Hassaniya,Arabic,1
+Thai,Indonesian,1
+Hebrew,Thamudic,1
+Arabic,Aragonese,1
+Hausa,Berom,1
+French,Bavarian,1
+French,Bislama,1
+Hausa,Chamba Daka,1
+German,Catawba,1
+German,Church Slavonic,1
+German,Chuukese,1
+German,Farefare,1
+Frankish,Franco-Provençal,1
+Frankish,Friulian,1
+Hausa,Epie,1
+Hausa,French,1
+Arabic,Atong (India),1
+Hebrew,Tigrinya,1
+Thai,Latvian,1
+Thai,Lithuanian,1
+Hausa,Ikulu,1
+Thai,Spanish,1
+Thai,Tai Dam,1
+Hebrew,Turkish,1
+Thai,Vietnamese,1
+Thracian,Aromanian,1
+Thracian,Greek,1
+Sanskrit,Garhwali,1
+Tibetan,Drung,1
+Tibetan,Dutch,1
+Tibetan,Dzongkha,1
+Romagnol,French,1
+Tibetan,Irish,1
+Tibetan,Italian,1
+Paraguayan Guaraní,Portuguese,1
+Tibetan,Korean,1
+Tibetan,Kurtop,1
+Tibetan,Manchu,1
+Tibetan,Mangghuer,1
+Tibetan,Portuguese,1
+Tibetan,Salar,1
+Tibetan,Sherpa,1
+Tibetan,Slovak,1
+Tibetan,Spanish,1
+Tibetan,Thai,1
+Tibetan,Turkish,1
+Tibetan,Vietnamese,1
+Tigrinya,Amharic,1
+Sanskrit,Hungarian,1
+Sanskrit,Iban,1
+Bactrian,Chinese,1
+Tlingit,Haida,1
+Toba Batak,Indonesian,1
+Bactrian,Sanskrit,1
+French,Cimbrian,1
+French,Emilian,1
+Georgian,Spanish,1
+Bactrian,Sogdian,1
+German,Alemannic German,1
+Bactrian,Tocharian A,1
+German,Azerbaijani,1
+German,Basque,1
+German,Bavarian,1
+German,Bislama,1
+German,Bourguignon,1
+Tok Pisin,Kap,1
+Tolai,Japanese,1
+Tolai,Samoan Plantation Pidgin,1
+Tonga (Malawi),English,1
+Tongan,English,1
+Tongan,Samoan,1
+Trinidadian Creole English,English,1
+Tsonga,English,1
+Bactrian,Tocharian B,1
+Amis,Chinese,1
+Amoy,Indonesian,1
+Angami,English,1
+Bactrian,Zazaki,1
+Anuta,English,1
+Anyi,English,1
+Anyi,Sranan Tongo,1
+Arabic,Acehnese,1
+Baekje,Japanese,1
+Tsou,Chinese,1
+Tswana,Afrikaans,1
+Tswana,Zulu,1
+Tulu,Arabic,1
+Turkish,Aramaic,1
+Bahnar,French,1
+Turkish,Central Kurdish,1
+Turkish,Danish,1
+Turkish,Erzya,1
+Turkish,Faroese,1
+Bahnar,Vietnamese,1
+Alemannic German,Portuguese,1
+Alutor,Itelmen,1
+Bajan,English,1
+American English,Korean,1
+Amharic,Argobba,1
+French,Greenlandic,1
+French,Hassaniya,1
+Georgian,Aramaic,1
+Georgian,Avar,1
+Balti,Chinese,1
+Georgian,Basque,1
+Baluchi,Sindhi,1
+Georgian,German,1
+Georgian,Japanese,1
+Georgian,Kabardian,1
+French,Cemuhî,1
+French,Central Kurdish,1
+French,Chickasaw,1
+Amharic,Baiso,1
+Amharic,Japanese,1
+Romani,Albanian,1
+Amharic,Oromo,1
+Amharic,Portuguese,1
+Turkish,Hebrew,1
+Turkish,Hindi,1
+Sanskrit,Ilocano,1
+Turkish,Karachay-Balkar,1
+Turkish,Latvian,1
+Sanskrit,Kamta,1
+Gaulish,Spanish,1
+Ge'ez,Argobba,1
+Bulgarian,Norwegian,1
+Ge'ez,Harari,1
+Ge'ez,Hebrew,1
+Ge'ez,Japanese,1
+Sanskrit,Kazakh,1
+Gelao,Chinese,1
+Georgian,Arabic,1
+Turkish,Ligurian,1
+Turkish,Lower Sorbian,1
+Turkish,Megleno-Romanian,1
+Turkish,Norwegian,1
+Turkish,Old Ruthenian,1
+Albanian,Megleno-Romanian,1
+Albanian,Portuguese,1
+Albanian,Slovene,1
+Albanian,Turkish,1
+Alemannic German,Dutch,1
+Alemannic German,Finnish,1
+Turkish,Sicilian,1
+Turkish,Swahili,1
+Sanskrit,Kholosi,1
+Romani,Portuguese,1
+Turkish,Telugu,1
+Turkish,Thai,1
+Romani,Slovak,1
+Turkish,Turkmen,1
+Azerbaijani,Central Kurdish,1
+Turkish,Urdu,1
+Azerbaijani,Dargwa,1
+Turkmen,Hindi,1
+Turkmen,Latvian,1
+Turkmen,Russian,1
+Tuvan,Chinese,1
+Ubykh,Adyghe,1
+Udmurt,Finnish,1
+Ukrainian,Arabic,1
+Ukrainian,Czech,1
+Ukrainian,Hindi,1
+Azerbaijani,Hebrew,1
+Ukrainian,Norwegian,1
+Ukrainian,Portuguese,1
+Azerbaijani,Lezgi,1
+Ga,English,1
+Galibi Carib,Catalan,1
+Galibi Carib,French,1
+Galibi Carib,Maquiritari,1
+Galibi Carib,Portuguese,1
+Azerbaijani,Northern Kurdish,1
+Azerbaijani,Tat,1
+Gaulish,Gothic,1
+Ukrainian,Slovak,1
+Umbrian,Etruscan,1
+Azerbaijani,Tsakhur,1
+Undetermined,Indonesian,1
+Upper Saxon,Lower Sorbian,1
+Azerbaijani,Turkish,1
+Sanskrit,Kodava,1
+Upper Sorbian,Yiddish,1
+Sanskrit,Latvian,1
+Urdu,Assyrian Neo-Aramaic,1
+Urdu,Bengali,1
+Urdu,Burushaski,1
+Urdu,German,1
+Sanskrit,Ledo Kaili,1
+Urdu,Italian,1
+Urdu,Kannada,1
+Urdu,Kodava,1
+Sanskrit,Lindu,1
+Sanskrit,Lithuanian,1
+Urdu,Portuguese,1
+Urdu,Russian,1
+French,Zulu,1
+Frisian,French,1
+Frisian,Latvian,1
+Frisian,Swedish,1
+Sanskrit,Macedonian,1
+Sanskrit,Maguindanao,1
+Friulian,Slovene,1
+Fula,Catalan,1
+Fula,English,1
+Sanskrit,Maithili,1
+French,Jeju,1
+Sanskrit,Masbatenyo,1
+French,Kashubian,1
+Urdu,Tulu,1
+Sanskrit,Northern Kurdish,1
+Uyghur,Manchu,1
+Uyghur,Tibetan,1
+Sanskrit,Pangasinan,1
+Akan,Kasem,1
+Akkadian,Abkhaz,1
+Akkadian,Egyptian,1
+Akkadian,Greek,1
+Akkadian,Hittite,1
+Sanskrit,Polish,1
+Akkadian,Spanish,1
+Uzbek,Latvian,1
+Uzbek,Tajik,1
+Valencian,French,1
+Romansch,French,1
+Venetian,Arabic,1
+Romani,Turkish,1
+Avar,Abkhaz,1
+Venetian,Friulian,1
+Venetian,Hungarian,1
+Venetian,Lithuanian,1
+Venetian,Romagnol,1
+Venetian,Romansch,1
+French,Magahi,1
+Avar,Kumyk,1
+French,Tokelauan,1
+Avestan,Assamese,1
+French,West Uvean,1
+French,Westrobothnian,1
+French,White Hmong,1
+French,Yola,1
+French,Yoruba,1
+French,Zazaki,1
+Vietnamese,Hungarian,1
+Vietnamese,Mang,1
+Afrikaans,Swahili,1
+Avestan,English,1
+Afrikaans,Yiddish,1
+Russian,Ahtna,1
+Ahom,Assamese,1
+Avestan,Tocharian B,1
+Ainu,Orok,1
+Aiwoo,Pileni,1
+Akan,Arabic,1
+Vietnamese,Nung,1
+Vietnamese,Pacoh,1
+Vietnamese,Polish,1
+Gujarati,Vaghri,1
+Vietnamese,White Hmong,1
+Vracada Apabhramsa,Arabic,1
+Võro,Finnish,1
+Walloon,Abkhaz,1
+Walloon,Dutch,1
+Waray-Waray,Cebuano,1
+Waray-Waray,Inabaknon,1
+Waray-Waray,Spanish,1
+Wardaman,Kriol,1
+Wayuu,Spanish,1
+Welsh,Cornish,1
+Russian,Albanian,1
+Welsh,Primitive Irish,1
+Gurani,Northern Kurdish,1
+Romanian,Albanian,1
+Western Cham,Khmer,1
+Western Mari,Russian,1
+Wik-Mungkan,English,1
+Wolof,Italian,1
+French,Mòcheno,1
+French,Ngazidja Comorian,1
+French,North Frisian,1
+French,Sabir,1
+French,Sanskrit,1
+French,Sardinian,1
+French,Sotho,1
+Guugu Yimidhirr,English,1
+French,Ligurian,1
+Wolof,Jamaican Creole,1
+Wolof,Portuguese,1
+Wolof,Spanish,1
+Woods Cree,English,1
+Written Oirat,Chagatai,1
+Written Oirat,Kazakh,1
+Written Oirat,Khakas,1
+Written Oirat,Mongolian,1
+Xhosa,Phuthi,1
+Abkhaz,Ubykh,1
+Afrikaans,Romanian,1
+Yiddish,Low German,1
+Guugu Yimidhirr,Inari Sami,1
+Yiddish,Portuguese,1
+Guyanese Creole English,Berbice Creole Dutch,1
+Afrikaans,Chinese,1
+French,Maore Comorian,1
+French,Matal,1
+Hadrami,Arabic,1
+French,Mon,1
+French,Moroccan Amazigh,1
+Yakut,Southern Yukaghir,1
+Hadza,English,1
+Yiddish,Alemannic German,1
+ǁXegwi,Swazi,1
+Afrikaans,Portuguese,1
+Yiddish,French,1
+Afrikaans,Chichewa,1
+Haida,English,1
+Yiddish,Ukrainian,1
+Yoruba,French,1
+Zulu,Spanish,1
+Zulu,Swazi,1
+English,Tahitian,1
+btk,Indonesian,1
+French,Nyâlayu,1
+ǃXóõ,Faroese,1
+English,Tangam,1
+Yiddish,Shelta,1
+French,Plains Cree,1
+Faroese,Slovak,1

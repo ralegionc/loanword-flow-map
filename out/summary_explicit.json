@@ -1,0 +1,24 @@
+{
+ "events": 301571,
+ "after_language_filter": 301571,
+ "after_proper_noun_filter": 253963,
+ "after_orthographic_filter": 252811,
+ "analysed": 175076,
+ "inferred_share": 0.0,
+ "dated": 129247,
+ "lineages": 478,
+ "receivers_with_shares": {
+  "before 1100": 20,
+  "1100-1500": 31,
+  "after 1500": 63
+ },
+ "dated_by_era": {
+  "before 1100": 5233.0,
+  "1100-1500": 7157.0,
+  "after 1500": 116858.0
+ },
+ "pairs_tested": 749,
+ "pairs_with_direction_in_two_eras": 37,
+ "reversals_nominal": 1,
+ "reversals_holm": 1
+}

@@ -1,0 +1,5 @@
+pair,p_pair,nominal,early_era,early_lender,early_ratio,early_loans,late_era,late_lender,late_ratio,late_loans,p_holm,reversal
+Czech / Polish,8.958877611826607e-07,True,1100-1500,Czech,9.33852140077821,37 vs 0,after 1500,Polish,4.08876694131229,18 vs 41,5.912859223805561e-05,True
+Dutch / German,9.11558832246898e-06,True,1100-1500,Dutch,2.3529956658920215,50 vs 48,after 1500,German,4.213907600490832,72 vs 576,0.0005925132409604837,True
+Dutch / English,3.533499502673998e-05,True,1100-1500,Dutch,8.031609573178857,179 vs 4,after 1500,English,18.895831556532407,297 vs 1122,0.002261439681711359,True
+English / Old Norse,0.025363034362535543,True,before 1100,English,3.8284647206981766,11 vs 22,1100-1500,Old Norse,1.739552576411483,1 vs 602,1.0,False
